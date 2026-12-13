@@ -4,7 +4,6 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>CARZONE KLEVI - Dyqan Online</title>
-<meta name="description" content="Aksesorë cilësorë për makinën tuaj në Shqipëri. Dërgesa në të gjithë vendin, pagesë në dorëzim. CARZONE KLEVI.">
 <style>
   @import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;800;900&display=swap');
 
@@ -64,45 +63,6 @@
   #main-page { opacity: 0; transition: opacity 0.8s ease; }
   #main-page.show { opacity: 1; }
 
-  .special-offer-banner {
-    display: none;
-    background: linear-gradient(90deg, #b30000, #e60000, #ff4d4d, #e60000, #b30000);
-    background-size: 200% 100%;
-    animation: bannerSlide 3s linear infinite;
-    padding: 14px 20px;
-    text-align: center;
-    font-size: 13px;
-    font-weight: 800;
-    letter-spacing: 1px;
-    color: #fff;
-    text-transform: uppercase;
-    border-bottom: 2px solid var(--gold);
-    position: relative;
-    z-index: 999;
-    text-shadow: 0 2px 4px rgba(0,0,0,0.5);
-  }
-  @keyframes bannerSlide {
-    0% { background-position: 0% 50%; }
-    100% { background-position: 200% 50%; }
-  }
-  .special-offer-banner .offer-emoji { font-size: 18px; margin: 0 5px; }
-  .special-offer-banner .offer-close {
-    position: absolute;
-    right: 12px;
-    top: 50%;
-    transform: translateY(-50%);
-    background: rgba(0,0,0,0.4);
-    border: none;
-    color: #fff;
-    width: 24px;
-    height: 24px;
-    border-radius: 50%;
-    cursor: pointer;
-    font-size: 14px;
-    font-weight: 900;
-  }
-  .special-offer-banner .offer-close:hover { background: rgba(0,0,0,0.7); }
-
   .top-bar { background: #000; text-align: center; padding: 12px; font-size: 11px; font-weight: 600; letter-spacing: 1px; color: var(--text-muted); border-bottom: 1px solid var(--border); }
   header { padding: 25px 20px; background: linear-gradient(180deg, rgba(13,13,13,0.9) 0%, rgba(8,8,8,0.5) 100%); backdrop-filter: blur(5px); border-bottom: 1px solid var(--border);}
   .logo-area { display: flex; justify-content: space-between; align-items: flex-start; margin-bottom: 25px; }
@@ -155,7 +115,7 @@
   .btn-add { flex: 1; text-align: center; background: #ffffff; color: #000000; padding: 10px 5px; border-radius: 6px; font-weight: 800; font-size: 10px; border: 1px solid #ffffff; cursor: pointer; transition: 0.3s; text-transform: uppercase; letter-spacing: 0.3px; display: flex; align-items: center; justify-content: center; gap: 4px; }
   .btn-add:hover:not(:disabled) { background: #e0e0e0; border-color: #e0e0e0; transform: translateY(-1px); }
   .btn-add:disabled { background: #555; border-color: #555; color: #888; cursor: not-allowed; }
-  .btn-wa { flex: 1; text-align: center; background: var(--green); color: #fff; padding: 10px 5px; border-radius: 6px; font-weight: 800; font-size: 10px; text-decoration: none; transition: 0.3s; box-shadow: 0 3px 10px rgba(37, 211, 102, 0.3); text-transform: uppercase; letter-spacing: 0.3px; display: flex; align-items: center; justify-content: center; gap: 4px; border: none; cursor: pointer;}
+  .btn-wa { flex: 1; text-align: center; background: var(--green); color: #fff; padding: 10px 5px; border-radius: 6px; font-weight: 800; font-size: 10px; text-decoration: none; transition: 0.3s; box-shadow: 0 3px 10px rgba(37, 211, 102, 0.3); text-transform: uppercase; letter-spacing: 0.3px; display: flex; align-items: center; justify-content: center; gap: 4px; }
   .btn-wa:hover { background: var(--green-hover); transform: translateY(-1px); box-shadow: 0 5px 15px rgba(37, 211, 102, 0.5); }
   .overlay { display: none; position: fixed; top: 0; left: 0; width: 100%; height: 100%; background: rgba(0,0,0,0.85); backdrop-filter: blur(5px); z-index: 1000; opacity: 0; transition: 0.3s; }
   .overlay.show { display: block; opacity: 1; }
@@ -236,29 +196,18 @@
   .thumbnails::-webkit-scrollbar-thumb { background: var(--red); border-radius: 10px; }
   .thumbnails img { width: 75px; height: 75px; object-fit: cover; border-radius: 10px; cursor: pointer; border: 2px solid var(--border); transition: 0.3s;}
   .thumbnails img.active { border-color: var(--red); box-shadow: 0 0 15px rgba(230,0,0,0.3);}
-  
-  .product-info { 
-    background: linear-gradient(145deg, #161616 0%, #0a0a0a 100%);
-    padding: 25px;
-    border-radius: 15px;
-    border: 1px solid #2a2a2a;
-    box-shadow: 0 10px 30px rgba(0,0,0,0.6), inset 0 1px 0 rgba(255,255,255,0.05);
-    margin-bottom: 20px;
-  }
-  
   .product-info h1 { font-size: 26px; margin-bottom: 15px; color: #fff; font-weight: 900; line-height: 1.2;}
   .product-info .price-large { font-size: 32px; font-weight: 900; color: var(--red); margin-bottom: 10px; text-shadow: 0 0 20px rgba(230,0,0,0.2);}
   .product-info .old-price-large { font-size: 18px; color: #777; text-decoration: line-through; font-weight: 600; margin-left: 10px; }
   .product-info .save-badge { display: inline-block; background: rgba(37,211,102,0.15); color: var(--green); padding: 5px 12px; border-radius: 8px; font-size: 12px; font-weight: 800; margin-bottom: 15px; border: 1px solid rgba(37,211,102,0.3); }
-  .product-info .desc-full { font-size: 14px; color: #ccc; line-height: 1.7; margin-bottom: 25px; }
-  .product-actions { display: flex; gap: 12px; margin-bottom: 20px; }
+  .product-info .desc-full { font-size: 15px; color: var(--text-muted); line-height: 1.8; margin-bottom: 35px; }
+  .product-actions { display: flex; gap: 12px; margin-bottom: 30px; }
   .product-actions button, .product-actions a { flex: 1; padding: 18px; border-radius: 10px; font-size: 14px; font-weight: 800; text-align: center; text-decoration: none; border: none; cursor: pointer; text-transform: uppercase; letter-spacing: 1px; transition: 0.3s;}
   .btn-add-large { background: #ffffff; color: #000000; border: 2px solid #ffffff !important; }
   .btn-add-large:hover:not(:disabled) { background: #e0e0e0; border-color: #e0e0e0; transform: translateY(-2px);}
   .btn-add-large:disabled { background: #555; border-color: #555; color: #888; cursor: not-allowed; }
   .btn-wa-large { background: var(--green); color: #fff; box-shadow: 0 5px 20px rgba(37, 211, 102, 0.3);}
   .btn-wa-large:hover { background: var(--green-hover); box-shadow: 0 8px 25px rgba(37, 211, 102, 0.5); transform: translateY(-2px);}
-  
   .side-menu { position: fixed; top: 0; left: -100%; width: 80%; max-width: 300px; height: 100%; background: #111; z-index: 2500; padding: 30px 20px; transition: 0.4s cubic-bezier(0.4, 0, 0.2, 1); display: flex; flex-direction: column; border-right: 1px solid var(--border); box-shadow: 10px 0 30px rgba(0,0,0,0.5); }
   .side-menu.open { left: 0; }
   .side-menu-header { display: flex; justify-content: space-between; align-items: center; margin-bottom: 30px; border-bottom: 1px solid var(--border); padding-bottom: 15px;}
@@ -267,186 +216,178 @@
   .side-menu a { color: var(--text-muted); text-decoration: none; padding: 15px 0; font-size: 16px; font-weight: 600; border-bottom: 1px solid rgba(255,255,255,0.05); transition: 0.3s; display: block; cursor: pointer;}
   .side-menu a:hover { color: #fff; padding-left: 10px; border-left: 3px solid var(--red);}
   .side-menu .admin-link { margin-top: auto; color: var(--red); font-weight: 800; border: 1px dashed var(--red); text-align: center; border-radius: 8px; padding: 15px; background: rgba(230,0,0,0.1);}
-  
+
+  /* ============================================ */
+  /* 🎄 EFEKTET E VITIT TË RI - TOPA & BORË       */
+  /* ============================================ */
+  #newYearEffects {
+    position: fixed;
+    top: 0; left: 0;
+    width: 100%; height: 100%;
+    pointer-events: none;
+    z-index: 9998;
+    overflow: hidden;
+    display: none;
+  }
+  #newYearEffects.active { display: block; }
+
+  /* Bora që bie */
+  .snowflake {
+    position: absolute;
+    top: -10px;
+    color: #fff;
+    opacity: 0.9;
+    text-shadow: 0 0 6px rgba(255,255,255,0.9), 0 0 12px rgba(200,220,255,0.6);
+    animation: snowFall linear infinite;
+    user-select: none;
+    pointer-events: none;
+  }
+  @keyframes snowFall {
+    0%   { transform: translateY(-10vh) translateX(0) rotate(0deg); opacity: 0; }
+    10%  { opacity: 1; }
+    90%  { opacity: 0.8; }
+    100% { transform: translateY(110vh) translateX(60px) rotate(360deg); opacity: 0; }
+  }
+
+  /* 🎄 6 Topa zbukurimi të varur me litar (përmasa të ndryshme) */
+  .xmas-ball {
+    position: absolute;
+    top: -20px;
+    border-radius: 50%;
+    animation: ballSwing ease-in-out infinite alternate;
+    transform-origin: top center;
+    user-select: none;
+    pointer-events: none;
+  }
+
+  /* Litari i varjes */
+  .xmas-ball::before {
+    content: '';
+    position: absolute;
+    top: calc(-1 * var(--string-height, 120px));
+    left: 50%;
+    transform: translateX(-50%);
+    width: 2px;
+    height: var(--string-height, 120px);
+    background: linear-gradient(180deg, rgba(255,255,255,0.9), rgba(255,255,255,0.4));
+    box-shadow: 0 0 4px rgba(255,255,255,0.5);
+  }
+
+  /* Kapaku i sipërm i topit (lidhja) */
+  .xmas-ball::after {
+    content: '';
+    position: absolute;
+    top: -8px; left: 50%;
+    transform: translateX(-50%);
+    width: 40%; height: 12%;
+    background: linear-gradient(180deg, #d4af37, #8b6914);
+    border-radius: 3px 3px 0 0;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.4);
+  }
+
+  /* Shkëlqimi i topit */
+  .xmas-ball .ball-shine {
+    position: absolute;
+    top: 18%; left: 22%;
+    width: 25%; height: 25%;
+    border-radius: 50%;
+    background: rgba(255,255,255,0.9);
+    filter: blur(1.5px);
+    pointer-events: none;
+  }
+
+  @keyframes ballSwing {
+    0%   { transform: rotate(-10deg); }
+    100% { transform: rotate(10deg); }
+  }
+
+  /* ============================================ */
+  /* 🎅 BABA GJYSH & KAPUÇ SIPËR LOGOS           */
+  /* ============================================ */
+  .xmas-logo-wrapper {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 8px;
+  }
+
+  .xmas-hat {
+    position: relative;
+    width: 55px;
+    height: 50px;
+    flex-shrink: 0;
+    filter: drop-shadow(0 3px 8px rgba(230, 0, 0, 0.5));
+    animation: hatFloat 3s ease-in-out infinite;
+  }
+  @keyframes hatFloat {
+    0%, 100% { transform: translateY(0) rotate(-3deg); }
+    50% { transform: translateY(-4px) rotate(3deg); }
+  }
+
+  .santa-icon {
+    width: 50px;
+    height: 50px;
+    flex-shrink: 0;
+    filter: drop-shadow(0 3px 8px rgba(230, 0, 0, 0.5));
+    animation: santaBounce 2.5s ease-in-out infinite;
+  }
+  @keyframes santaBounce {
+    0%, 100% { transform: translateY(0) scale(1); }
+    50% { transform: translateY(-5px) scale(1.05); }
+  }
+
+  .logo-text-wrap {
+    display: flex;
+    flex-direction: column;
+  }
+
+  /* Kapuç i vogël mbi germën Z */
+  .logo-hat {
+    position: relative;
+    display: inline-block;
+  }
+  .logo-hat::after {
+    content: '🎅';
+    position: absolute;
+    top: -28px;
+    left: 50%;
+    transform: translateX(-50%);
+    font-size: 22px;
+    animation: hatWiggle 2s ease-in-out infinite;
+    filter: drop-shadow(0 2px 4px rgba(0,0,0,0.6));
+  }
+  @keyframes hatWiggle {
+    0%, 100% { transform: translateX(-50%) rotate(-8deg); }
+    50% { transform: translateX(-50%) rotate(8deg); }
+  }
+
+  /* Borë shtesë mbi header */
+  .header-snow {
+    position: absolute;
+    top: -5px; left: 0; right: 0;
+    height: 20px;
+    pointer-events: none;
+    background: 
+      radial-gradient(circle at 10% 50%, #fff 3px, transparent 4px),
+      radial-gradient(circle at 25% 30%, #fff 4px, transparent 5px),
+      radial-gradient(circle at 40% 60%, #fff 3px, transparent 4px),
+      radial-gradient(circle at 55% 40%, #fff 4px, transparent 5px),
+      radial-gradient(circle at 70% 55%, #fff 3px, transparent 4px),
+      radial-gradient(circle at 85% 35%, #fff 4px, transparent 5px),
+      radial-gradient(circle at 95% 50%, #fff 3px, transparent 4px);
+    opacity: 0.8;
+    filter: blur(0.3px);
+  }
+
   @media (min-width: 768px) {
-    .product-content { display: flex; gap: 40px; padding: 40px 20px; align-items: flex-start; }
+    .product-content { display: flex; gap: 40px; padding: 40px 20px; }
     .product-gallery { flex: 1.1; }
-    .product-info { flex: 1; padding: 35px; }
+    .product-info { flex: 1; padding-top: 20px;}
     .main-image-container { height: 450px; }
     .hero h1 { font-size: 48px; }
   }
-
-  .reviews-section { margin-top: 0; background: transparent; padding: 0; border: none; }
-  .reviews-section h3 { font-size: 18px; color: #fff; margin-bottom: 20px; font-weight: 800; text-transform: uppercase; }
-  .reviews-average { display: flex; align-items: center; gap: 15px; margin-bottom: 20px; padding-bottom: 20px; border-bottom: 1px solid var(--border); }
-  .reviews-average .avg-number { font-size: 42px; font-weight: 900; color: var(--gold); }
-  .reviews-average .avg-stars { font-size: 20px; letter-spacing: 2px; }
-  .reviews-average .avg-count { font-size: 12px; color: var(--text-muted); }
-  .review-card { background: #0a0a0a; padding: 15px; border-radius: 10px; margin-bottom: 12px; border: 1px solid var(--border); }
-  .review-card-header { display: flex; justify-content: space-between; margin-bottom: 8px; align-items: center; }
-  .review-card-header .name { font-weight: 700; font-size: 13px; color: #fff; }
-  .review-card-header .date { font-size: 11px; color: #666; }
-  .review-stars { color: var(--gold); font-size: 14px; margin-bottom: 8px; letter-spacing: 2px; }
-  .review-comment { font-size: 13px; color: var(--text-muted); line-height: 1.6; }
-  .add-review-form { background: #151515; padding: 20px; border-radius: 12px; margin-top: 20px; border: 1px solid var(--border); }
-  .add-review-form h4 { font-size: 14px; color: var(--gold); margin-bottom: 12px; font-weight: 700; }
-  .add-review-form input, .add-review-form textarea { width: 100%; padding: 12px; background: #0a0a0a; border: 1px solid var(--border); color: #fff; border-radius: 8px; margin-bottom: 10px; font-family: 'Montserrat', sans-serif; font-size: 13px; }
-  .star-picker { display: flex; gap: 5px; margin-bottom: 12px; font-size: 26px; cursor: pointer; }
-  .star-picker .star { color: #444; transition: 0.2s; }
-  .star-picker .star.active { color: var(--gold); text-shadow: 0 0 10px rgba(255,180,0,0.5); }
-  .submit-review-btn { background: var(--gold); color: #000; border: none; padding: 12px 25px; border-radius: 8px; font-weight: 800; cursor: pointer; text-transform: uppercase; font-size: 12px; letter-spacing: 1px; transition: 0.3s; width: 100%; }
-  .submit-review-btn:hover { background: #ffc94d; transform: translateY(-1px); }
-
-  .festive-balls { position: fixed; top: 0; left: 0; width: 100%; height: 100%; pointer-events: none; z-index: 5; overflow: hidden; }
-  .ball-wrapper { position: absolute; top: 0; display: flex; flex-direction: column; align-items: center; animation: swing 3s ease-in-out infinite alternate; transform-origin: top center; }
-  .ball-thread { width: 2px; background: linear-gradient(180deg, #ffd700, rgba(255,215,0,0.4)); box-shadow: 0 0 4px rgba(255,215,0,0.6); }
-  .ball-cap { width: 10px; height: 10px; background: radial-gradient(circle at 30% 30%, #ffe066, #b38600); border-radius: 2px; box-shadow: 0 0 8px #ffd700; margin-bottom: -2px; z-index: 2; }
-  .ball { width: 42px; height: 42px; border-radius: 50%; position: relative; animation: ballGlow 3s ease-in-out infinite alternate; }
-  @keyframes ballGlow { 0% { filter: brightness(1); } 100% { filter: brightness(1.25); } }
-  .ball.red    { background: radial-gradient(circle at 30% 30%, #ff4d4d, #b30000); box-shadow: inset -6px -6px 12px rgba(0,0,0,0.6), 0 0 20px rgba(230,0,0,0.6); }
-  .ball.green  { background: radial-gradient(circle at 30% 30%, #4dff88, #006622); box-shadow: inset -6px -6px 12px rgba(0,0,0,0.6), 0 0 20px rgba(37,211,102,0.6); }
-  .ball.gold   { background: radial-gradient(circle at 30% 30%, #ffe066, #b38600); box-shadow: inset -6px -6px 12px rgba(0,0,0,0.6), 0 0 20px rgba(255,180,0,0.6); }
-  .ball.blue   { background: radial-gradient(circle at 30% 30%, #66b3ff, #003d80); box-shadow: inset -6px -6px 12px rgba(0,0,0,0.6), 0 0 20px rgba(100,180,255,0.6); }
-  .ball.silver { background: radial-gradient(circle at 30% 30%, #f0f0f0, #888); box-shadow: inset -6px -6px 12px rgba(0,0,0,0.6), 0 0 20px rgba(200,200,200,0.6); }
-  .ball.purple { background: radial-gradient(circle at 30% 30%, #c44dff, #4d0066); box-shadow: inset -6px -6px 12px rgba(0,0,0,0.6), 0 0 20px rgba(180,80,255,0.6); }
-
-  .ball-wrapper:nth-child(1) { left: 4%;  animation-delay: 0s;   animation-duration: 3.2s; }
-  .ball-wrapper:nth-child(2) { left: 19%; animation-delay: 0.4s; animation-duration: 2.8s; }
-  .ball-wrapper:nth-child(3) { left: 36%; animation-delay: 0.2s; animation-duration: 3.5s; }
-  .ball-wrapper:nth-child(4) { left: 53%; animation-delay: 0.7s; animation-duration: 3.0s; }
-  .ball-wrapper:nth-child(5) { left: 70%; animation-delay: 0.3s; animation-duration: 3.3s; }
-  .ball-wrapper:nth-child(6) { left: 86%; animation-delay: 0.9s; animation-duration: 2.9s; }
-  .ball-wrapper:nth-child(7) { left: 95%; animation-delay: 0.5s; animation-duration: 3.1s; }
-
-  .ball-wrapper:nth-child(1) .ball-thread { height: 20px; }
-  .ball-wrapper:nth-child(2) .ball-thread { height: 120px; }
-  .ball-wrapper:nth-child(3) .ball-thread { height: 55px; }
-  .ball-wrapper:nth-child(4) .ball-thread { height: 180px; }
-  .ball-wrapper:nth-child(5) .ball-thread { height: 35px; }
-  .ball-wrapper:nth-child(6) .ball-thread { height: 90px; }
-  .ball-wrapper:nth-child(7) .ball-thread { height: 10px; }
-
-  @keyframes swing { 0% { transform: rotate(-8deg); } 100% { transform: rotate(8deg); } }
-
-  .snowflakes { position: fixed; top: 0; left: 0; width: 100%; height: 100%; pointer-events: none; z-index: 4; overflow: hidden; }
-  .snowflake { position: absolute; top: -20px; color: #ffffff; font-size: 14px; opacity: 0.85; text-shadow: 0 0 6px rgba(255,255,255,0.8); animation: fall linear infinite; user-select: none; }
-  @keyframes fall { 0% { transform: translateY(-10vh) translateX(0) rotate(0deg); opacity: 1; } 100% { transform: translateY(110vh) translateX(50px) rotate(360deg); opacity: 0.3; } }
-  .festive-balls.option-b .ball { width: 50px; height: 50px; }
-  .festive-balls.option-b .ball-cap { width: 12px; height: 12px; }
-
-  .newyear-container { position: fixed; top: 0; left: 0; width: 100%; height: 100%; pointer-events: none; z-index: 5; overflow: hidden; }
-  .star { position: absolute; color: #fff; font-size: 14px; text-shadow: 0 0 10px #fff, 0 0 20px #ffd700, 0 0 30px #ffd700; animation: twinkle 2s ease-in-out infinite; }
-  @keyframes twinkle { 0%, 100% { opacity: 0.3; transform: scale(0.8); } 50% { opacity: 1; transform: scale(1.3); } }
-  .firework { position: absolute; width: 4px; height: 4px; border-radius: 50%; animation: explode 3s ease-out infinite; }
-  .firework::before, .firework::after { content: ''; position: absolute; top: 50%; left: 50%; width: 100%; height: 100%; border-radius: 50%; transform: translate(-50%, -50%); box-shadow: 0 -40px 0 2px currentColor, 0 40px 0 2px currentColor, 40px 0 0 2px currentColor, -40px 0 0 2px currentColor, 28px -28px 0 2px currentColor, -28px -28px 0 2px currentColor, 28px 28px 0 2px currentColor, -28px 28px 0 2px currentColor; }
-  .firework::after { box-shadow: 20px -35px 0 1px currentColor, -20px -35px 0 1px currentColor, 20px 35px 0 1px currentColor, -20px 35px 0 1px currentColor, 35px -20px 0 1px currentColor, -35px -20px 0 1px currentColor, 35px 20px 0 1px currentColor, -35px 20px 0 1px currentColor; }
-  @keyframes explode { 0% { transform: scale(0); opacity: 1; } 40% { transform: scale(1.4); opacity: 1; } 100% { transform: scale(0.8); opacity: 0; } }
-  .firework:nth-child(1) { top: 15%; left: 15%; color: #ff4d4d; animation-delay: 0s; }
-  .firework:nth-child(2) { top: 25%; left: 75%; color: #ffd700; animation-delay: 0.6s; }
-  .firework:nth-child(3) { top: 60%; left: 30%; color: #4dff88; animation-delay: 1.2s; }
-  .firework:nth-child(4) { top: 70%; left: 85%; color: #66b3ff; animation-delay: 1.8s; }
-  .firework:nth-child(5) { top: 40%; left: 55%; color: #ff66ff; animation-delay: 2.4s; }
-
-  .confetti { position: absolute; top: -20px; width: 8px; height: 14px; opacity: 0.9; animation: confettiFall linear infinite; }
-  @keyframes confettiFall { 0% { transform: translateY(-10vh) rotate(0deg); opacity: 1; } 100% { transform: translateY(110vh) rotate(720deg); opacity: 0.4; } }
-
-  .mega-firework { position: fixed; top: 50%; left: 50%; width: 10px; height: 10px; border-radius: 50%; z-index: 9998; pointer-events: none; transform: translate(-50%, -50%); animation: megaExplode 3.5s ease-out forwards; }
-  .mega-firework::before, .mega-firework::after { content: ''; position: absolute; top: 50%; left: 50%; width: 100%; height: 100%; border-radius: 50%; transform: translate(-50%, -50%); box-shadow: 0 -120px 0 5px currentColor, 0 120px 0 5px currentColor, 120px 0 0 5px currentColor, -120px 0 0 5px currentColor, 85px -85px 0 5px currentColor, -85px -85px 0 5px currentColor, 85px 85px 0 5px currentColor, -85px 85px 0 5px currentColor; }
-  .mega-firework::after { box-shadow: 60px -105px 0 3px currentColor, -60px -105px 0 3px currentColor, 60px 105px 0 3px currentColor, -60px 105px 0 3px currentColor, 105px -60px 0 3px currentColor, -105px -60px 0 3px currentColor, 105px 60px 0 3px currentColor, -105px 60px 0 3px currentColor, 0 -65px 0 2px #fff, 0 65px 0 2px #fff, 65px 0 0 2px #fff, -65px 0 0 2px #fff; }
-  @keyframes megaExplode { 0% { transform: translate(-50%, -50%) scale(0); opacity: 1; } 15% { transform: translate(-50%, -50%) scale(0.5); opacity: 1; } 40% { transform: translate(-50%, -50%) scale(3); opacity: 1; } 70% { transform: translate(-50%, -50%) scale(5); opacity: 0.7; } 100% { transform: translate(-50%, -50%) scale(6); opacity: 0; } }
-
-  .newyear-text { position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); font-size: 90px; font-weight: 900; letter-spacing: 6px; background: linear-gradient(135deg, #ffd700, #ff4d4d, #ffd700, #ff4d4d); background-size: 300% 300%; -webkit-background-clip: text; background-clip: text; -webkit-text-fill-color: transparent; color: transparent; animation: shimmer 3s ease-in-out infinite, floatY 4s ease-in-out infinite; text-align: center; line-height: 1; pointer-events: none; filter: drop-shadow(0 0 20px rgba(255,215,0,0.6)); font-family: 'Montserrat', sans-serif; white-space: nowrap; opacity: 0; transition: opacity 0.6s ease; }
-  .newyear-text.show { opacity: 1; }
-  .newyear-text small { display: block; font-size: 16px; letter-spacing: 8px; margin-top: 8px; -webkit-text-fill-color: #fff; color: #fff; text-shadow: 0 0 15px #ffd700; }
-  @keyframes shimmer { 0%, 100% { background-position: 0% 50%; } 50% { background-position: 100% 50%; } }
-  @keyframes floatY { 0%, 100% { transform: translate(-50%, -50%) translateY(0); } 50% { transform: translate(-50%, -50%) translateY(-15px); } }
-
-  .november-container { position: fixed; top: 0; left: 0; width: 100%; height: 100%; pointer-events: none; z-index: 5; overflow: hidden; }
-  .eagle-symbol { position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); font-size: 200px; color: #e60000; opacity: 0.05; font-weight: 900; animation: eaglePulse 4s ease-in-out infinite; pointer-events: none; filter: drop-shadow(0 0 40px rgba(230,0,0,0.5)); user-select: none; }
-  @keyframes eaglePulse { 0%, 100% { opacity: 0.04; transform: translate(-50%, -50%) scale(1); } 50% { opacity: 0.08; transform: translate(-50%, -50%) scale(1.05); } }
-  .mini-flag { position: absolute; top: -30px; width: 32px; height: 22px; background: #e60000; border-radius: 2px; box-shadow: 0 2px 8px rgba(230,0,0,0.5), inset 0 0 0 1px rgba(0,0,0,0.2); animation: flagFall linear infinite; overflow: hidden; opacity: 0.9; }
-  .mini-flag::before { content: '🦅'; position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); font-size: 14px; color: #000; text-shadow: 0 0 4px rgba(0,0,0,0.5); }
-  @keyframes flagFall { 0% { transform: translateY(-10vh) rotate(0deg); opacity: 1; } 100% { transform: translateY(110vh) rotate(720deg); opacity: 0.2; } }
-  .al-star { position: absolute; color: #ff1a1a; font-size: 16px; text-shadow: 0 0 10px #ff1a1a, 0 0 20px #e60000; animation: alTwinkle 2.5s ease-in-out infinite; }
-  @keyframes alTwinkle { 0%, 100% { opacity: 0.3; transform: scale(0.8) rotate(0deg); } 50% { opacity: 1; transform: scale(1.4) rotate(180deg); } }
-  .flag-wave { position: absolute; height: 3px; width: 200px; background: linear-gradient(90deg, transparent, #e60000, #000000, #e60000, transparent); box-shadow: 0 0 15px #e60000; animation: waveMove 6s linear infinite; }
-  @keyframes waveMove { 0% { transform: translateX(-250px); opacity: 0; } 20% { opacity: 1; } 80% { opacity: 1; } 100% { transform: translateX(calc(100vw + 50px)); opacity: 0; } }
-  .flag-wave:nth-child(1) { top: 15%; animation-delay: 0s; }
-  .flag-wave:nth-child(2) { top: 45%; animation-delay: 1.5s; }
-  .flag-wave:nth-child(3) { top: 75%; animation-delay: 3s; }
-  .november-text { position: absolute; bottom: 60px; left: 50%; transform: translateX(-50%); font-size: 28px; font-weight: 900; color: #e60000; letter-spacing: 8px; text-shadow: 0 0 20px rgba(230,0,0,0.8), 0 2px 4px rgba(0,0,0,0.9); white-space: nowrap; animation: textGlow 3s ease-in-out infinite; pointer-events: none; opacity: 0.85; font-family: 'Montserrat', sans-serif; }
-  .november-text small { display: block; font-size: 11px; letter-spacing: 6px; color: #fff; text-shadow: 0 0 10px #e60000; text-align: center; margin-top: 5px; }
-  @keyframes textGlow { 0%, 100% { text-shadow: 0 0 20px rgba(230,0,0,0.8), 0 2px 4px rgba(0,0,0,0.9); } 50% { text-shadow: 0 0 40px rgba(230,0,0,1), 0 0 60px rgba(255,50,50,0.6), 0 2px 4px rgba(0,0,0,0.9); } }
-
-  .quick-order-modal {
-      display: none; position: fixed; top: 0; left: 0; width: 100%; height: 100%;
-      background: rgba(0,0,0,0.85); backdrop-filter: blur(5px); z-index: 5000;
-      justify-content: center; align-items: center;
-  }
-  .quick-order-modal.show { display: flex; }
-  .quick-order-content {
-      background: #121212; border: 1px solid var(--border); border-radius: 15px;
-      padding: 25px; width: 90%; max-width: 400px; box-shadow: 0 10px 30px rgba(0,0,0,0.5);
-      animation: fadeIn 0.3s ease;
-  }
-  .quick-order-content h3 { color: #fff; margin-bottom: 15px; font-size: 16px; border-bottom: 1px solid var(--border); padding-bottom: 10px;}
-  
-  @media (max-width: 600px) {
-    .ball { width: 30px; height: 30px; }
-    .festive-balls.option-b .ball { width: 34px; height: 34px; }
-    .ball-thread { max-height: 100px !important; }
-    .newyear-text { font-size: 50px; letter-spacing: 3px; }
-    .newyear-text small { font-size: 11px; letter-spacing: 4px; }
-    .firework::before { box-shadow: 0 -22px 0 1px currentColor, 0 22px 0 1px currentColor, 22px 0 0 1px currentColor, -22px 0 0 1px currentColor, 15px -15px 0 1px currentColor, -15px -15px 0 1px currentColor, 15px 15px 0 1px currentColor, -15px 15px 0 1px currentColor; }
-    .firework::after { display: none; }
-    .mega-firework::before { box-shadow: 0 -60px 0 3px currentColor, 0 60px 0 3px currentColor, 60px 0 0 3px currentColor, -60px 0 0 3px currentColor, 42px -42px 0 3px currentColor, -42px -42px 0 3px currentColor, 42px 42px 0 3px currentColor, -42px 42px 0 3px currentColor; }
-    .mega-firework::after { display: none; }
-    .eagle-symbol { font-size: 120px; }
-    .november-text { font-size: 16px; letter-spacing: 4px; bottom: 30px; }
-    .november-text small { font-size: 9px; letter-spacing: 3px; }
-    .mini-flag { width: 24px; height: 16px; }
-    .flag-wave { width: 120px; }
-  }
 </style>
 </head><body>
-
-<div class="mega-firework" id="megaFirework" style="display:none; color:#ffd700;"></div>
-<div class="festive-balls" id="festiveBalls" style="display: none;">
-  <div class="ball-wrapper"><div class="ball-thread"></div><div class="ball-cap"></div><div class="ball red"></div></div>
-  <div class="ball-wrapper"><div class="ball-thread"></div><div class="ball-cap"></div><div class="ball green"></div></div>
-  <div class="ball-wrapper"><div class="ball-thread"></div><div class="ball-cap"></div><div class="ball gold"></div></div>
-  <div class="ball-wrapper"><div class="ball-thread"></div><div class="ball-cap"></div><div class="ball blue"></div></div>
-  <div class="ball-wrapper"><div class="ball-thread"></div><div class="ball-cap"></div><div class="ball red"></div></div>
-  <div class="ball-wrapper"><div class="ball-thread"></div><div class="ball-cap"></div><div class="ball silver"></div></div>
-  <div class="ball-wrapper"><div class="ball-thread"></div><div class="ball-cap"></div><div class="ball purple"></div></div>
-</div>
-<div class="snowflakes" id="snowflakesContainer" style="display: none;"></div>
-<div class="newyear-container" id="newyearContainer" style="display: none;">
-  <div class="star" style="top: 8%;  left: 12%; animation-delay: 0s;">★</div>
-  <div class="star" style="top: 15%; left: 45%; animation-delay: 0.3s; font-size: 10px;">✦</div>
-  <div class="star" style="top: 22%; left: 78%; animation-delay: 0.6s;">★</div>
-  <div class="star" style="top: 40%; left: 8%;  animation-delay: 0.9s; font-size: 10px;">✧</div>
-  <div class="star" style="top: 55%; left: 92%; animation-delay: 1.2s;">✦</div>
-  <div class="star" style="top: 75%; left: 20%; animation-delay: 0.4s; font-size: 12px;">★</div>
-  <div class="star" style="top: 85%; left: 65%; animation-delay: 0.7s;">✧</div>
-  <div class="star" style="top: 5%;  left: 88%; animation-delay: 1s;   font-size: 10px;">✦</div>
-  <div class="star" style="top: 32%; left: 55%; animation-delay: 1.5s; font-size: 10px;">✦</div>
-  <div class="star" style="top: 65%; left: 5%;  animation-delay: 0.8s;">★</div>
-  <div class="firework"></div><div class="firework"></div><div class="firework"></div><div class="firework"></div><div class="firework"></div>
-  <div class="newyear-text" id="newyearText">2027<small>GËZUAR VITIN E RI</small></div>
-</div>
-<div class="november-container" id="novemberContainer" style="display: none;">
-  <div class="eagle-symbol">🦅</div>
-  <div class="flag-wave"></div><div class="flag-wave"></div><div class="flag-wave"></div>
-  <div class="al-star" style="top: 10%; left: 8%;  animation-delay: 0s;">★</div>
-  <div class="al-star" style="top: 20%; left: 85%; animation-delay: 0.5s; font-size: 12px;">✦</div>
-  <div class="al-star" style="top: 35%; left: 15%; animation-delay: 1s;   font-size: 10px;">★</div>
-  <div class="al-star" style="top: 50%; left: 90%; animation-delay: 0.3s;">✧</div>
-  <div class="al-star" style="top: 65%; left: 5%;  animation-delay: 0.8s; font-size: 12px;">✦</div>
-  <div class="al-star" style="top: 80%; left: 75%; animation-delay: 1.2s;">★</div>
-  <div class="al-star" style="top: 90%; left: 30%; animation-delay: 0.6s; font-size: 10px;">✧</div>
-  <div class="november-text">28 NËNTORI<small>FESTA E FLAMURIT</small></div>
-</div>
 
 <div id="preloader">
   <div class="loader-content">
@@ -460,23 +401,56 @@
   </div>
 </div>
 
-<div class="quick-order-modal" id="quickOrderModal">
-    <div class="quick-order-content" id="quickOrderContent"></div>
-</div>
+<!-- 🎄 Efektet e Vitit të Ri -->
+<div id="newYearEffects"></div>
 
 <div id="main-page">
-  <div class="special-offer-banner" id="specialOfferBanner" style="display: none;">
-    <span class="offer-emoji">🔥</span>
-    <span id="offerText">OFERTA SPECIALE - ZBRITJE DERI 40%!</span>
-    <span class="offer-emoji">🔥</span>
-    <button class="offer-close" onclick="document.getElementById('specialOfferBanner').style.display='none'">×</button>
-  </div>
-
-  <div class="top-bar">🚚 Transport në të gjithë Shqipërinë • 💵 Pagesë në dorëzim ose me Kartë</div>
-  <header>
+  <div class="top-bar">🎅 Gëzuar Krishtlindjet! • 🚚 Transport në të gjithë Shqipërinë • 💵 Pagesë në dorëzim ose me Kartë</div>
+  <header style="position: relative;">
+    <div class="header-snow"></div>
     <div class="logo-area">
       <div>
-        <div class="logo" id="siteLogo">CAR<span>ZONE</span></div>
+        <div class="xmas-logo-wrapper">
+          <!-- 🎩 Kapuç BabaGjyshi -->
+          <svg class="xmas-hat" viewBox="0 0 55 50" xmlns="http://www.w3.org/2000/svg">
+            <!-- Kapuçi i kuq -->
+            <path d="M 8 32 Q 10 10 28 8 Q 45 6 50 25 L 52 30 Q 48 28 45 30 L 42 35 Q 30 38 15 36 Q 10 35 8 32 Z" fill="#e60000"/>
+            <!-- Shiriti i bardhë -->
+            <ellipse cx="28" cy="34" rx="22" ry="6" fill="#ffffff"/>
+            <!-- Pomponi -->
+            <circle cx="50" cy="22" r="6" fill="#ffffff"/>
+            <!-- Hije -->
+            <path d="M 8 32 Q 10 10 28 8 Q 45 6 50 25" stroke="#990000" stroke-width="1.5" fill="none" opacity="0.5"/>
+          </svg>
+          
+          <!-- 🎅 BabaGjyshi -->
+          <svg class="santa-icon" viewBox="0 0 50 50" xmlns="http://www.w3.org/2000/svg">
+            <!-- Kapuç -->
+            <path d="M 10 18 Q 12 2 25 2 Q 38 2 40 18 L 38 20 Q 30 15 25 15 Q 20 15 12 20 Z" fill="#e60000"/>
+            <circle cx="40" cy="12" r="4" fill="#ffffff"/>
+            <!-- Shirit kapuçi -->
+            <rect x="10" y="17" width="30" height="4" rx="2" fill="#ffffff"/>
+            <!-- Fytyra -->
+            <circle cx="25" cy="30" r="12" fill="#ffd9b3"/>
+            <!-- Mjekra e bardhë -->
+            <path d="M 13 30 Q 15 45 25 46 Q 35 45 37 30 Q 32 36 25 36 Q 18 36 13 30 Z" fill="#ffffff"/>
+            <!-- Mustaqet -->
+            <ellipse cx="20" cy="31" rx="4" ry="2.5" fill="#ffffff"/>
+            <ellipse cx="30" cy="31" rx="4" ry="2.5" fill="#ffffff"/>
+            <!-- Syttë -->
+            <circle cx="20" cy="27" r="1.8" fill="#000"/>
+            <circle cx="30" cy="27" r="1.8" fill="#000"/>
+            <!-- Hundza -->
+            <ellipse cx="25" cy="29" rx="2" ry="1.5" fill="#e8a87c"/>
+            <!-- Faqet e kuqe -->
+            <circle cx="16" cy="31" r="2.5" fill="#ffb3b3" opacity="0.7"/>
+            <circle cx="34" cy="31" r="2.5" fill="#ffb3b3" opacity="0.7"/>
+          </svg>
+
+          <div class="logo-text-wrap">
+            <div class="logo" id="siteLogo">CAR<span>ZONE</span></div>
+          </div>
+        </div>
         <div class="subtitle" id="siteSubtitle">Aksesorë për makinën</div>
         <div class="menu-toggle" onclick="toggleSideMenu()">
           <span style="font-size: 20px;">☰</span> Menuja
@@ -506,7 +480,7 @@
   </div>
 
   <section class="hero">
-    <h3>AKSESORË PËR MAKINËN TËNDE</h3>
+    <h3>🎅 AKSESORË PËR MAKINËN TËNDE 🎄</h3>
     <h1>STIL, SIGURI<br><span>DHE KOMODITET</span></h1>
     <p>Zgjidh aksesorë praktikë për ta bërë makinën tënde më rehatshme dhe më të organizuar.</p>
     <a href="#products" class="hero-btn">Shiko produktet →</a>
@@ -540,27 +514,34 @@
       <button class="close-btn" onclick="closePanels()">×</button>
     </div>
     <div id="cartItemsList"></div>
+
     <div class="coupon-box" id="couponBox">
       <input type="text" id="couponInput" placeholder="Kod Zbritjeje...">
       <button onclick="aplikoKupon()">Apliko</button>
     </div>
     <div id="couponAppliedBox" style="display:none;"></div>
+    
     <div class="cart-summary">
       <div class="summary-row"><span>Nëntotali:</span> <span id="cartSubtotal">0 L</span></div>
       <div class="summary-row discount-row" id="cartDiscountRow" style="display:none;"><span>Zbritja:</span> <span id="cartDiscount">-0 L</span></div>
       <div class="summary-row"><span>Transporti:</span> <span id="cartShipping">0 L</span></div>
       <div class="summary-row total"><span>Totali Final:</span> <span id="cartGrandTotal">0 L</span></div>
     </div>
+
     <div id="checkoutForm" class="checkout-section">
       <h3>📝 Të dhënat e dërgimit</h3>
       <input type="text" id="cliEmri" placeholder="Emri dhe Mbiemri">
       <input type="tel" id="cliTelefoni" placeholder="Numri i telefonit">
+      
       <select id="cliQyteti" onchange="ndryshoPosten()"></select>
+
       <input type="text" id="cliAdresa" placeholder="Adresa e saktë (Rruga, Nr, Lagjja)">
+      
       <button type="button" onclick="marrLokacionin()" style="width:100%; padding:12px; background:#1a1a1a; color:#fff; border:1px solid var(--border); border-radius:8px; font-weight:700; margin-bottom:12px; cursor:pointer; display:flex; align-items:center; justify-content:center; gap:5px;">
         📍 Dërgo Lokacionin tënd (GPS)
       </button>
       <p id="statusLokacioni" style="font-size:11px; color:var(--green); margin-bottom:10px; display:none; text-align:center;">Lokacioni u kap me sukses!</p>
+
       <div id="paymentSelectionArea" style="display: none;">
         <h3 style="margin-top:15px;">💳 Zgjidh Mënyrën e Pagesës</h3>
         <select id="cliPagesa" style="margin-bottom:15px; font-weight:bold; border-color: var(--red);">
@@ -569,10 +550,12 @@
         </select>
         <p id="infoPagesa" style="font-size:12px; color:var(--text-muted); margin-bottom:15px;">Ju do të paguani kur të merrni porosinë.</p>
       </div>
+      
       <input type="hidden" id="cliPagesaFshehur" value="Pagesë në Dorëzim (Cash)">
       <textarea id="cliShenime" placeholder="Shënime shtesë (Opsionale)" rows="2"></textarea>
       <button class="checkout-btn" onclick="dergoPorosine()">✅ Përfundo Porosinë</button>
     </div>
+
     <button id="btnShowCheckout" class="checkout-btn" onclick="shfaqCheckout()" style="display: block;">Vazhdo me Porosinë</button>
   </div>
 
@@ -590,7 +573,7 @@
 
   <footer class="site-footer" id="kontakt">
     <h2>CAR<span>ZONE</span></h2>
-    <p>Aksesorë për makinën • Shqipëri</p>
+    <p>🎅 Gëzuar Krishtlindjet nga CARZONE! 🎄</p>
     <div class="contact-info" id="footerPhone">📞 0683736780</div>
     <div class="contact-info" id="footerEmail">📧 info@carzone.al</div>
     <p style="margin-top: 15px;">Transport në të gjithë Shqipërinë. Pagesë në dorëzim ose me Kartë.</p>
@@ -617,187 +600,49 @@
   window.getDoc = getDoc;
   window.setDoc = setDoc;
   window.dispatchEvent(new Event('firebaseReady'));
-</script>
-
-<script>
-  const IMGBB_API_KEY = "07386dda0574256ec0b326a5c4f365cf";
-  let lokacioniGps = "";
-  let activeCoupon = null;
-  let selectedRating = 0;
-  let currentProductForReview = null;
-  let currentQuickOrderProduct = null;
-
-  window._miniVariantProduct = null;
-  window._miniVariantFromModal = false;
-  window._miniSelectedVariant = null;
-  window._miniMode = null;
-
-  // NDRYSHIMI 1: Vlera e paracaktuar u kthye ne 0 (Fikur) ne vend te 3 (Viti i Ri)
-  let festiveMode = parseInt(localStorage.getItem('cz_festive_mode'));
-  if (isNaN(festiveMode)) {
-    festiveMode = 0; 
-    localStorage.setItem('cz_festive_mode', 0);
-  }
-
-  let newyearTextTimer = null;
-
-  function applyFestiveMode() {
-    const balls = document.getElementById('festiveBalls');
-    const snowContainer = document.getElementById('snowflakesContainer');
-    const newyearContainer = document.getElementById('newyearContainer');
-    const novemberContainer = document.getElementById('novemberContainer');
-    const newyearText = document.getElementById('newyearText');
-
-    balls.classList.remove('option-b');
-    snowContainer.innerHTML = '';
-    document.querySelectorAll('.confetti').forEach(c => c.remove());
-    document.querySelectorAll('.mini-flag').forEach(f => f.remove());
-    if (newyearTextTimer) { clearTimeout(newyearTextTimer); newyearTextTimer = null; }
-    if (newyearText) newyearText.classList.remove('show');
-
-    balls.style.display = 'none';
-    snowContainer.style.display = 'none';
-    newyearContainer.style.display = 'none';
-    novemberContainer.style.display = 'none';
-
-    if (festiveMode === 1) {
-      balls.style.display = 'block';
-    } else if (festiveMode === 2) {
-      balls.style.display = 'block';
-      balls.classList.add('option-b');
-      snowContainer.style.display = 'block';
-      krijoBoren();
-    } else if (festiveMode === 3) {
-      newyearContainer.style.display = 'block';
-      krijoKonfetin();
-      if (newyearText) {
-        setTimeout(() => {
-          newyearText.classList.add('show');
-          newyearTextTimer = setTimeout(() => { newyearText.classList.remove('show'); }, 5000);
-        }, 300);
-      }
-    } else if (festiveMode === 4) {
-      novemberContainer.style.display = 'block';
-      krijoFlamujt();
-    }
-  }
-
-  function krijoBoren() {
-    const container = document.getElementById('snowflakesContainer');
-    if (!container) return;
-    container.innerHTML = '';
-    const symbols = ['❄', '❅', '❆', '•', '✻', '✺'];
-    const total = 60;
-    for (let i = 0; i < total; i++) {
-      const flake = document.createElement('div');
-      flake.className = 'snowflake';
-      flake.innerText = symbols[Math.floor(Math.random() * symbols.length)];
-      flake.style.left = Math.random() * 100 + '%';
-      flake.style.fontSize = (8 + Math.random() * 18) + 'px';
-      flake.style.animationDuration = (4 + Math.random() * 8) + 's';
-      flake.style.animationDelay = (Math.random() * 8) + 's';
-      flake.style.opacity = 0.4 + Math.random() * 0.6;
-      container.appendChild(flake);
-    }
-  }
-
-  function krijoKonfetin() {
-    const container = document.getElementById('newyearContainer');
-    if (!container) return;
-    container.querySelectorAll('.confetti').forEach(c => c.remove());
-    const colors = ['#ff4d4d', '#ffd700', '#4dff88', '#66b3ff', '#ff66ff', '#ffffff', '#ffb400'];
-    for (let i = 0; i < 45; i++) {
-      const c = document.createElement('div');
-      c.className = 'confetti';
-      c.style.left = Math.random() * 100 + '%';
-      c.style.background = colors[Math.floor(Math.random() * colors.length)];
-      c.style.animationDuration = (4 + Math.random() * 6) + 's';
-      c.style.animationDelay = (Math.random() * 6) + 's';
-      c.style.transform = 'rotate(' + (Math.random() * 360) + 'deg)';
-      c.style.borderRadius = Math.random() > 0.5 ? '50%' : '2px';
-      container.appendChild(c);
-    }
-  }
-
-  function krijoFlamujt() {
-    const container = document.getElementById('novemberContainer');
-    if (!container) return;
-    container.querySelectorAll('.mini-flag').forEach(f => f.remove());
-    const total = 30;
-    for (let i = 0; i < total; i++) {
-      const flag = document.createElement('div');
-      flag.className = 'mini-flag';
-      flag.style.left = Math.random() * 100 + '%';
-      flag.style.animationDuration = (5 + Math.random() * 7) + 's';
-      flag.style.animationDelay = (Math.random() * 8) + 's';
-      flag.style.transform = 'rotate(' + (Math.random() * 30 - 15) + 'deg)';
-      container.appendChild(flag);
-    }
-  }
-
-  function shfaqMegaFishekzjarr() {
-    const mega = document.getElementById('megaFirework');
-    if (!mega) return;
-    const colors = ['#ffd700', '#ff4d4d', '#4dff88', '#66b3ff', '#ff66ff'];
-    let idx = 0;
-    function shpërthe() {
-      mega.style.color = colors[idx % colors.length];
-      idx++;
-      mega.style.display = 'block';
-      mega.style.animation = 'none';
-      void mega.offsetWidth;
-      mega.style.animation = 'megaExplode 3.5s ease-out forwards';
-      setTimeout(() => { mega.style.display = 'none'; }, 3600);
-    }
-    shpërthe();
-    setTimeout(shpërthe, 1200);
-    setTimeout(shpërthe, 2400);
-  }
-
+</script><script>
   window.addEventListener('DOMContentLoaded', () => {
     setTimeout(() => {
       document.getElementById('preloader').classList.add('hide');
       document.getElementById('main-page').classList.add('show');
-      setTimeout(() => { document.getElementById('preloader').style.display = 'none'; }, 800);
-      // NDRYSHIMI 2: U hoq linja qe shfaqte mega fishekzjarrin automatikisht ketu
-    }, 3000);
-    
-    setTimeout(() => { checkSpecialOffer(); }, 3500);
+      setTimeout(() => { document.getElementById('preloader').style.display = 'none'; }, 800); 
+    }, 3000); 
   });
 
-  function checkSpecialOffer() {
-    const discounted = products.filter(p => p.discount && p.discount > 0);
-    if (discounted.length > 0) {
-      const maxDisc = Math.max(...discounted.map(p => p.discount));
-      document.getElementById('offerText').innerText = `OFERTA SPECIALE - ZBRITJE DERI ${maxDisc}%!`;
-      document.getElementById('specialOfferBanner').style.display = 'block';
-    } else {
-      document.getElementById('specialOfferBanner').style.display = 'none';
-    }
-  }
-
-  applyFestiveMode();
+  const IMGBB_API_KEY = "07386dda0574256ec0b326a5c4f365cf";
+  let lokacioniGps = "";
+  let activeCoupon = null;
 
   const defaultProducts = [
-    { id: 1, emri: "LED Ambient Light", pershkrimi: "Set ndriçimi LED RGB për interierin e makinës.", cmimi: 2500, discount: 0, kategoria: "ndricim", stoku: 10, fotot: ["https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=600&q=80"], opsionet: [] }
+    { id: 1, emri: "LED Ambient Light", pershkrimi: "Set ndriçimi LED RGB për interierin e makinës.", cmimi: 2500, discount: 0, kategoria: "ndricim", stoku: 10, fotot: ["https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=600&q=80"] },
+    { id: 2, emri: "Logo Volkswagen për Dyer", pershkrimi: "Drita LED që projekton logon e Volkswagen në tokë.", cmimi: 1800, discount: 0, kategoria: "ndricim", stoku: 5, fotot: ["https://images.unsplash.com/photo-1542362567-b07e54358753?w=600&q=80"] }
   ];
 
   const defaultQytetet = [
-    { emri: "Tiranë", cmimi: 300 }, { emri: "Durrës", cmimi: 350 }, { emri: "Vlorë", cmimi: 400 },
-    { emri: "Shkodër", cmimi: 400 }, { emri: "Elbasan", cmimi: 350 }, { emri: "Fier", cmimi: 400 },
-    { emri: "Korçë", cmimi: 450 }, { emri: "Berat", cmimi: 400 }, { emri: "Lushnjë", cmimi: 350 },
-    { emri: "Pogradec", cmimi: 450 }, { emri: "Kavajë", cmimi: 350 }, { emri: "Gjirokastër", cmimi: 450 },
+    { emri: "Tiranë", cmimi: 300 },
+    { emri: "Durrës", cmimi: 350 },
+    { emri: "Vlorë", cmimi: 400 },
+    { emri: "Shkodër", cmimi: 400 },
+    { emri: "Elbasan", cmimi: 350 },
+    { emri: "Fier", cmimi: 400 },
+    { emri: "Korçë", cmimi: 450 },
+    { emri: "Berat", cmimi: 400 },
+    { emri: "Lushnjë", cmimi: 350 },
+    { emri: "Pogradec", cmimi: 450 },
+    { emri: "Kavajë", cmimi: 350 },
+    { emri: "Gjirokastër", cmimi: 450 },
     { emri: "Tjeter", cmimi: 400 }
   ];
 
   let products = JSON.parse(localStorage.getItem('cz_products_cache')) || defaultProducts;
   let cart = JSON.parse(localStorage.getItem('cz_cart')) || [];
   let favorites = JSON.parse(localStorage.getItem('cz_favs')) || [];
-  let reviews = JSON.parse(localStorage.getItem('cz_reviews')) || {};
   
   let siteSettings = JSON.parse(localStorage.getItem('cz_settings_cache')) || { 
     emri: "CARZONE", numri: "0683736780", telFooter: "0683736780", emailFooter: "info@carzone.al", posta: 300, adminPass: "Klevi123", kuponet: [], kartaAktiv: false,
-    bgImage: "", bgColor: "#080808", qytetet: defaultQytetet
+    bgImage: "", bgColor: "#080808",
+    qytetet: defaultQytetet,
+    newYearEnabled: true
   };
   
   if(!siteSettings.kuponet) siteSettings.kuponet = [];
@@ -805,12 +650,103 @@
   if(!siteSettings.bgImage) siteSettings.bgImage = "";
   if(!siteSettings.bgColor) siteSettings.bgColor = "#080808";
   if(!siteSettings.qytetet || siteSettings.qytetet.length === 0) siteSettings.qytetet = defaultQytetet;
+  if(siteSettings.newYearEnabled === undefined) siteSettings.newYearEnabled = true;
   
   siteSettings.adminPass = "Klevi123";
   
   let currentCategory = 'all';
   let currentSearch = '';
   const fallbackImage = "https://images.unsplash.com/photo-1494976388531-d1058494cdd8?w=400&q=80";
+
+  /* ============================================ */
+  /* 🎄 SISTEMI I EFEKTEVE TË VITIT TË RI         */
+  /* (AUTO-AKTIV PËR TË GJITHË VIZITORËT)         */
+  /* ============================================ */
+
+  function createSnowflakes(count = 60) {
+    const container = document.getElementById('newYearEffects');
+    if (!container) return;
+    container.querySelectorAll('.snowflake').forEach(el => el.remove());
+    
+    const snowChars = ['❄', '❅', '❆', '✻', '✼', '❉'];
+    for (let i = 0; i < count; i++) {
+      const snow = document.createElement('div');
+      snow.className = 'snowflake';
+      snow.textContent = snowChars[Math.floor(Math.random() * snowChars.length)];
+      snow.style.left = Math.random() * 100 + '%';
+      snow.style.fontSize = (Math.random() * 1.2 + 0.5) + 'em';
+      snow.style.animationDuration = (Math.random() * 8 + 6) + 's';
+      snow.style.animationDelay = (Math.random() * 10) + 's';
+      snow.style.opacity = Math.random() * 0.6 + 0.4;
+      container.appendChild(snow);
+    }
+  }
+
+  /* 🎄 6 Topa të varur me përmasa të ndryshme */
+  function createChristmasBalls() {
+    const container = document.getElementById('newYearEffects');
+    if (!container) return;
+    container.querySelectorAll('.xmas-ball').forEach(el => el.remove());
+    
+            const colors = [
+      'radial-gradient(circle at 30% 30%, #ff6b6b, #c00000)',
+      'radial-gradient(circle at 30% 30%, #6bff8c, #008a2e)',
+      'radial-gradient(circle at 30% 30%, #ffe66b, #c79a00)',
+      'radial-gradient(circle at 30% 30%, #6bb5ff, #0055c7)',
+      'radial-gradient(circle at 30% 30%, #d66bff, #7a00c7)',
+      'radial-gradient(circle at 30% 30%, #ff6bd6, #c0007a)'
+    ];
+    
+    const ballsConfig = [
+      { size: 45, left: 8,  stringHeight: 80,  duration: 2.8, delay: 0.0 },
+      { size: 70, left: 22, stringHeight: 140, duration: 3.2, delay: 0.3 },
+      { size: 35, left: 38, stringHeight: 60,  duration: 2.4, delay: 0.6 },
+      { size: 55, left: 55, stringHeight: 110, duration: 3.0, delay: 0.2 },
+      { size: 35, left: 72, stringHeight: 85, duration: 3.5, delay: 0.5 },
+      { size: 50, left: 88, stringHeight: 95,  duration: 2.6, delay: 0.8 }
+    ];
+    
+    ballsConfig.forEach((cfg, i) => {
+      const ball = document.createElement('div');
+      ball.className = 'xmas-ball';
+      ball.style.left = cfg.left + '%';
+      ball.style.width = cfg.size + 'px';
+      ball.style.height = cfg.size + 'px';
+      ball.style.background = colors[i % colors.length];
+      ball.style.setProperty('--string-height', cfg.stringHeight + 'px');
+      ball.style.top = cfg.stringHeight + 'px';
+      ball.style.animationDuration = cfg.duration + 's';
+      ball.style.animationDelay = cfg.delay + 's';
+      ball.style.boxShadow = `inset -${cfg.size*0.15}px -${cfg.size*0.15}px ${cfg.size*0.3}px rgba(0,0,0,0.4), inset ${cfg.size*0.1}px ${cfg.size*0.1}px ${cfg.size*0.25}px rgba(255,255,255,0.5), 0 0 ${cfg.size*0.4}px rgba(255,255,255,0.3)`;
+      
+      const shine = document.createElement('div');
+      shine.className = 'ball-shine';
+      ball.appendChild(shine);
+      
+      container.appendChild(ball);
+    });
+  }
+
+  function activateNewYearEffects() {
+    const container = document.getElementById('newYearEffects');
+    if (!container) return;
+    container.classList.add('active');
+    createSnowflakes(60);
+    createChristmasBalls();
+  }
+
+  function deactivateNewYearEffects() {
+    const container = document.getElementById('newYearEffects');
+    if (!container) return;
+    container.classList.remove('active');
+    container.querySelectorAll('.snowflake, .xmas-ball').forEach(el => el.remove());
+  }
+
+  function initNewYearEffects() {
+    if (siteSettings.newYearEnabled !== false) {
+      setTimeout(() => activateNewYearEffects(), 500);
+    }
+  }
 
   function getShippingCostForCity(cityName) {
     const c = siteSettings.qytetet.find(q => q.emri === cityName);
@@ -824,6 +760,7 @@
     siteSettings.qytetet.forEach(q => {
       const opt = document.createElement('option');
       opt.value = q.emri;
+      opt.setAttribute('data-posta', q.cmimi);
       opt.textContent = `${q.emri} (${parseInt(q.cmimi).toLocaleString()} L)`;
       sel.appendChild(opt);
     });
@@ -858,13 +795,7 @@
         const data = docSnap.data();
         if(data.produktet && data.produktet.length > 0) {
           products = data.produktet;
-          products.forEach(p => { 
-              if(p.discount === undefined) p.discount = 0; 
-              if(!p.opsionet) p.opsionet = []; 
-              if(p.opsionet.length > 0 && typeof p.opsionet[0] === 'string') {
-                  p.opsionet = p.opsionet.map(o => ({ emri: o, stoku: 1 }));
-              }
-          });
+          products.forEach(p => { if(p.discount === undefined) p.discount = 0; });
           localStorage.setItem('cz_products_cache', JSON.stringify(products)); 
         }
         if(data.cilesimet) {
@@ -875,19 +806,21 @@
           if(!siteSettings.bgImage) siteSettings.bgImage = "";
           if(!siteSettings.bgColor) siteSettings.bgColor = "#080808";
           if(!siteSettings.qytetet || siteSettings.qytetet.length === 0) siteSettings.qytetet = defaultQytetet;
+          if(siteSettings.newYearEnabled === undefined) siteSettings.newYearEnabled = true;
           localStorage.setItem('cz_settings_cache', JSON.stringify(siteSettings));
-        }
-        if(data.reviews) {
-          reviews = data.reviews;
-          localStorage.setItem('cz_reviews', JSON.stringify(reviews));
         }
       } else {
         await ruajNeFirebase();
       }
-      applySettings(); renderProducts(); renderCart(); renderFavs(); updateBadges(); renderCityOptions(); checkSpecialOffer();
+      applySettings(); renderProducts(); renderCart(); renderFavs(); updateBadges(); renderCityOptions();
+      if (siteSettings.newYearEnabled !== false) {
+        setTimeout(() => activateNewYearEffects(), 300);
+      } else {
+        deactivateNewYearEffects();
+      }
     } catch (e) {
       console.error("Gabim ne Firebase:", e);
-      applySettings(); renderProducts(); renderCart(); renderFavs(); updateBadges(); renderCityOptions(); checkSpecialOffer();
+      applySettings(); renderProducts(); renderCart(); renderFavs(); updateBadges(); renderCityOptions();
     }
   }
 
@@ -897,12 +830,10 @@
       siteSettings.adminPass = "Klevi123"; 
       await window.setDoc(window.doc(window.db, "carzone", "te_dhenat"), {
         produktet: products,
-        cilesimet: siteSettings,
-        reviews: reviews
+        cilesimet: siteSettings
       });
       localStorage.setItem('cz_products_cache', JSON.stringify(products));
       localStorage.setItem('cz_settings_cache', JSON.stringify(siteSettings));
-      localStorage.setItem('cz_reviews', JSON.stringify(reviews));
     } catch (e) {
       console.error("Gabim gjatë ruajtjes:", e);
       alert("⚠️ Nuk u ruajt në server! Kontrollo internetin.");
@@ -969,7 +900,6 @@
   function saveCartLocally() {
     localStorage.setItem('cz_cart', JSON.stringify(cart));
     localStorage.setItem('cz_favs', JSON.stringify(favorites));
-    localStorage.setItem('cz_reviews', JSON.stringify(reviews));
   }
 
   function renderProducts() {
@@ -1000,10 +930,6 @@
         ? `<div class="price-wrap"><div class="price price-discounted">${finalPrice.toLocaleString()} <span>L</span></div><div class="old-price">${p.cmimi.toLocaleString()} L</div></div>`
         : `<div class="price-wrap"><div class="price">${finalPrice.toLocaleString()} <span>L</span></div></div>`;
 
-      const productReviews = reviews[p.id] || [];
-      const avgRating = productReviews.length > 0 ? (productReviews.reduce((s, r) => s + r.stars, 0) / productReviews.length).toFixed(1) : 0;
-      const starsHTML = avgRating > 0 ? `<div style="font-size:11px; color:var(--gold); margin-bottom:6px;">${'★'.repeat(Math.round(avgRating))}${'☆'.repeat(5-Math.round(avgRating))} <span style="color:#888;">(${productReviews.length})</span></div>` : '';
-
       card.innerHTML = `
         <div class="img-container">
           <img src="${p.fotot[0]}" onerror="this.src='${fallbackImage}'">
@@ -1012,13 +938,12 @@
         <button class="fav-btn ${isFav ? 'active' : ''}" onclick="event.stopPropagation(); toggleFav(${p.id}, this)">♥</button>
         <div class="card-body">
           <h3>${p.emri}</h3>
-          ${starsHTML}
           <div class="desc">${p.pershkrimi}</div>
           ${priceHTML}
           ${stockHTML}
           <div class="btn-group">
             <button class="btn-add" onclick="event.stopPropagation(); addToCart(${p.id})" ${btnDisabled}>🛒 Shto</button>
-            <button class="btn-wa" onclick="event.stopPropagation(); quickOrder(${p.id})">POROSIT</button>
+            <a href="https://wa.me/355${siteSettings.numri.substring(1)}?text=Pershendetje,%20dua%20te%20porosit%20${encodeURIComponent(p.emri)}" class="btn-wa" target="_blank" onclick="event.stopPropagation()">Porosit</a>
           </div>
         </div>
       `;
@@ -1026,118 +951,9 @@
     });
   }
 
-  function quickOrder(id) {
-      const p = products.find(prod => prod.id === id);
-      if (!p) return;
-      
-      if (!p.opsionet || p.opsionet.length === 0) {
-          window.open(`https://wa.me/355${siteSettings.numri.substring(1)}?text=Pershendetje,%20dua%20te%20porosit%20${encodeURIComponent(p.emri)}`, '_blank');
-          return;
-      }
-      
-      hapModalOpsione(p, 'whatsapp', false);
-  }
-
-  function hapModalOpsione(p, mode, fromModal) {
-      const modal = document.getElementById('quickOrderModal');
-      const content = document.getElementById('quickOrderContent');
-      
-      window._miniVariantProduct = p;
-      window._miniMode = mode;
-      window._miniVariantFromModal = fromModal;
-      window._miniSelectedVariant = null;
-      
-      const actionText = mode === 'cart' ? '🛒 Shto në Shportë' : '💬 Vazhdo në WhatsApp';
-      const actionColor = mode === 'cart' ? '#fff' : 'var(--green)';
-      const actionTextColor = mode === 'cart' ? '#000' : '#fff';
-      
-      let opsionetHTML = p.opsionet.map(op => {
-          const hasStock = op.stoku > 0;
-          return `
-            <div onclick="selectMiniVariant(this, '${op.emri.replace(/'/g, "\\'")}', ${hasStock})" 
-                 style="border: 2px solid #333; padding: 12px; margin-bottom: 10px; border-radius: 8px; cursor: ${hasStock ? 'pointer' : 'not-allowed'}; display: flex; justify-content: space-between; align-items: center; background: ${hasStock ? '#111' : '#1a0000'}; opacity: ${hasStock ? '1' : '0.6'}; transition: 0.3s;">
-                <span style="font-weight: 700; color: ${hasStock ? '#fff' : 'var(--red)'}; font-size: 14px;">${op.emri}</span>
-                <span style="font-size: 11px; font-weight: 800; color: ${hasStock ? 'var(--green)' : 'var(--red)'};">${hasStock ? '✓ Gjendje (' + op.stoku + ')' : '✕ S\'ka'}</span>
-            </div>
-          `;
-      }).join('');
-      
-      content.innerHTML = `
-          <h3>Zgjidh Opsionin: ${p.emri}</h3>
-          <div id="miniVariantOptions">${opsionetHTML}</div>
-          <button onclick="submitMiniVariant()" style="width: 100%; background: ${actionColor}; color: ${actionTextColor}; padding: 15px; border: none; border-radius: 8px; font-weight: 900; font-size: 14px; margin-top: 15px; cursor: pointer; text-transform: uppercase;">${actionText}</button>
-          <button onclick="closeQuickOrder()" style="width: 100%; background: #333; color: #fff; padding: 12px; border: none; border-radius: 8px; font-weight: 800; font-size: 12px; margin-top: 8px; cursor: pointer; text-transform: uppercase;">Anulo</button>
-      `;
-      
-      modal.classList.add('show');
-  }
-
-  function selectMiniVariant(element, variantName, hasStock) {
-      if (!hasStock) {
-          alert("⚠️ Ky opsion aktualisht nuk ka në gjendje!");
-          return;
-      }
-      
-      const boxes = element.parentElement.querySelectorAll('div');
-      boxes.forEach(box => {
-          box.style.borderColor = '#333';
-          box.style.backgroundColor = '#111';
-      });
-      
-      element.style.borderColor = 'var(--green)';
-      element.style.backgroundColor = 'rgba(37, 211, 102, 0.1)';
-      
-      window._miniSelectedVariant = variantName;
-  }
-
-  function submitMiniVariant() {
-      if (!window._miniSelectedVariant) {
-          alert("⚠️ Ju lutem zgjidhni një opsion!");
-          return;
-      }
-      
-      const p = window._miniVariantProduct;
-      const variant = window._miniSelectedVariant;
-      const mode = window._miniMode;
-      const fromModal = window._miniVariantFromModal;
-      
-      closeQuickOrder();
-      
-      if (mode === 'cart') {
-          const existing = cart.find(item => item.id === p.id && item.variant === variant);
-          if (existing) {
-              existing.qty += 1;
-          } else {
-              cart.push({ id: p.id, qty: 1, variant: variant });
-          }
-          
-          saveCartLocally(); updateBadges(); renderCart();
-          
-          if (fromModal) {
-              closeProduct();
-              togglePanel('cartPanel');
-          } else {
-              alert("✅ " + p.emri + " (" + variant + ") u shtua në shportë!");
-          }
-      } else if (mode === 'whatsapp') {
-          window.open(`https://wa.me/355${siteSettings.numri.substring(1)}?text=Pershendetje,%20dua%20te%20porosit%20${encodeURIComponent(p.emri)}%20(Opsioni:%20${encodeURIComponent(variant)})`, '_blank');
-      }
-  }
-
-  function closeQuickOrder() {
-      document.getElementById('quickOrderModal').classList.remove('show');
-      window._miniVariantProduct = null;
-      window._miniSelectedVariant = null;
-      window._miniMode = null;
-      window._miniVariantFromModal = false;
-      currentQuickOrderProduct = null;
-      window.quickSelectedVariant = null;
-  }
-
   function openProduct(id) {
     const p = products.find(prod => prod.id === id);
     if (!p) return;
-    currentProductForReview = p;
     const container = document.getElementById('productModalContent');
     
     let fototHTML = p.fotot.map((f, i) => 
@@ -1155,24 +971,6 @@
       ? `<div class="price-large">${finalPrice.toLocaleString()} L <span class="old-price-large">${p.cmimi.toLocaleString()} L</span></div><div class="save-badge">💰 Kurseni ${savings.toLocaleString()} L (-${p.discount}%)</div>`
       : `<div class="price-large">${finalPrice.toLocaleString()} L</div>`;
 
-    let opsionetHTML = '';
-    if (p.opsionet && p.opsionet.length > 0) {
-        opsionetHTML = `
-        <div style="margin-bottom: 20px; background: rgba(0,0,0,0.3); padding: 15px; border-radius: 10px; border: 1px solid #333;">
-            <h3 style="font-size: 13px; color: #fff; margin-bottom: 10px; text-transform: uppercase; letter-spacing: 1px;">Zgjidh Opsionin:</h3>
-            <div style="display: flex; flex-wrap: wrap; gap: 10px;">
-                ${p.opsionet.map((op) => `
-                    <div class="variant-box" onclick="selectVariant(this, '${op.emri.replace(/'/g, "\\'")}', ${op.stoku > 0})" 
-                         style="border: 2px solid #333; padding: 10px 15px; border-radius: 8px; cursor: ${op.stoku > 0 ? 'pointer' : 'not-allowed'}; font-size: 12px; font-weight: bold; background: ${op.stoku > 0 ? '#111' : '#1a0000'}; transition: 0.3s; color: #fff;">
-                        ${op.emri} <span style="font-size:10px; color:${op.stoku > 0 ? 'var(--green)' : 'var(--red)'}; display:block; margin-top:2px;">${op.stoku > 0 ? 'Në Gjendje (' + op.stoku + ')' : 'S\'ka'}</span>
-                    </div>
-                `).join('')}
-            </div>
-        </div>`;
-    }
-
-    window.selectedVariantForCart = ""; 
-
     container.innerHTML = `
       <div class="product-gallery">
         <div class="main-image-container"><img src="${p.fotot[0] || fallbackImage}" id="mainProductImg" onerror="this.src='${fallbackImage}'"></div>
@@ -1182,134 +980,15 @@
         <h1>${p.emri}</h1>
         ${priceHTML}
         <div class="stock-info" style="margin-bottom: 20px; font-size: 13px;">${stockText}</div>
-        
-        ${opsionetHTML}
-        
         <p class="desc-full">${p.pershkrimi}</p>
         <div class="product-actions">
-          <button class="btn-add-large" onclick="addToCart(${p.id}, window.selectedVariantForCart, true)" ${btnDisabled}>🛒 Shto në Shportë</button>
-          <a href="#" onclick="porositDirektNgaModal(${p.id}, event)" class="btn-wa-large">Porosit direkt</a>
+          <button class="btn-add-large" onclick="addToCart(${p.id}); closeProduct(); togglePanel('cartPanel');" ${btnDisabled}>🛒 Shto në Shportë</button>
+          <a href="https://wa.me/355${siteSettings.numri.substring(1)}?text=Pershendetje,%20dua%20te%20porosit%20${encodeURIComponent(p.emri)}" class="btn-wa-large" target="_blank">Porosit direkt</a>
         </div>
-        ${buildReviewsSection(p.id)}
       </div>
     `;
     document.getElementById('productModal').style.display = 'block';
     document.body.style.overflow = 'hidden'; 
-
-    setTimeout(() => {
-      const starPicker = document.getElementById('starPicker');
-      if (starPicker) {
-        starPicker.querySelectorAll('.star').forEach(star => {
-          star.addEventListener('click', () => {
-            const val = parseInt(star.dataset.value);
-            selectedRating = val;
-            starPicker.querySelectorAll('.star').forEach(s => {
-              if (parseInt(s.dataset.value) <= val) s.classList.add('active');
-              else s.classList.remove('active');
-            });
-          });
-        });
-      }
-    }, 50);
-  }
-
-  function selectVariant(element, variantName, hasStock) {
-    if (!hasStock) {
-        alert("⚠️ Ky opsion aktualisht nuk ka në gjendje!");
-        return;
-    }
-    
-    const boxes = element.parentElement.querySelectorAll('.variant-box');
-    boxes.forEach(box => {
-        box.style.borderColor = '#333';
-        box.style.backgroundColor = '#111';
-    });
-    
-    element.style.borderColor = 'var(--green)';
-    element.style.backgroundColor = 'rgba(37, 211, 102, 0.1)';
-    
-    window.selectedVariantForCart = variantName;
-  }
-
-  function porositDirektNgaModal(id, event) {
-    event.preventDefault();
-    const p = products.find(prod => prod.id === id);
-    if (!p) return;
-    
-    let variantText = "";
-    if (p.opsionet && p.opsionet.length > 0) {
-        if (!window.selectedVariantForCart) {
-            alert("⚠️ Ju lutem zgjidhni një opsion para se të porositni!");
-            return;
-        }
-        variantText = ` (Opsioni: ${window.selectedVariantForCart})`;
-    }
-    
-    window.open(`https://wa.me/355${siteSettings.numri.substring(1)}?text=Pershendetje,%20dua%20te%20porosit%20${encodeURIComponent(p.emri)}${encodeURIComponent(variantText)}`, '_blank');
-  }
-
-  function buildReviewsSection(productId) {
-    const productReviews = reviews[productId] || [];
-    const avg = productReviews.length > 0 ? (productReviews.reduce((s, r) => s + r.stars, 0) / productReviews.length).toFixed(1) : 0;
-    
-    let reviewsHTML = productReviews.map(r => `
-      <div class="review-card">
-        <div class="review-card-header">
-          <span class="name">${r.name}</span>
-          <span class="date">${r.date}</span>
-        </div>
-        <div class="review-stars">${'★'.repeat(r.stars)}${'☆'.repeat(5-r.stars)}</div>
-        <div class="review-comment">${r.comment}</div>
-      </div>
-    `).join('') || '<p style="color:#666; font-size:13px;">Nuk ka vlerësime ende. Bëhu i pari që vlerëson!</p>';
-
-    return `
-      <div class="reviews-section">
-        <h3>⭐ Vlerësimet (${productReviews.length})</h3>
-        ${productReviews.length > 0 ? `
-        <div class="reviews-average">
-          <div class="avg-number">${avg}</div>
-          <div>
-            <div class="avg-stars" style="color:var(--gold);">${'★'.repeat(Math.round(avg))}${'☆'.repeat(5-Math.round(avg))}</div>
-            <div class="avg-count">${productReviews.length} vlerësime</div>
-          </div>
-        </div>` : ''}
-        <div>${reviewsHTML}</div>
-        <div class="add-review-form">
-          <h4>✍️ Lër vlerësimin tënd</h4>
-          <input type="text" id="reviewName" placeholder="Emri juaj" maxlength="30">
-          <div class="star-picker" id="starPicker">
-            <span class="star" data-value="1">★</span>
-            <span class="star" data-value="2">★</span>
-            <span class="star" data-value="3">★</span>
-            <span class="star" data-value="4">★</span>
-            <span class="star" data-value="5">★</span>
-          </div>
-          <textarea id="reviewComment" rows="3" placeholder="Komenti juaj..." maxlength="300"></textarea>
-          <button class="submit-review-btn" onclick="submitReview(${productId})">Dërgo Vlerësimin</button>
-        </div>
-      </div>
-    `;
-  }
-
-  async function submitReview(productId) {
-    const name = document.getElementById('reviewName').value.trim();
-    const comment = document.getElementById('reviewComment').value.trim();
-    if (!name) { alert("⚠️ Shkruaj emrin tënd!"); return; }
-    if (!comment) { alert("⚠️ Shkruaj një koment!"); return; }
-    if (selectedRating === 0) { alert("⚠️ Zgjidh sa yje i jep produktit!"); return; }
-
-    const today = new Date();
-    const dateStr = today.toLocaleDateString('sq-AL', { day: '2-digit', month: 'short', year: 'numeric' });
-
-    if (!reviews[productId]) reviews[productId] = [];
-    reviews[productId].push({ name, comment, stars: selectedRating, date: dateStr });
-    
-    saveCartLocally();
-    await ruajNeFirebase();
-    alert("✅ Faleminderit për vlerësimin tënd!");
-    selectedRating = 0;
-    openProduct(productId); 
   }
 
   function ndryshoFotonMadhe(thumb, src) {
@@ -1349,73 +1028,53 @@
     });
   }
 
-  function addToCart(id, variant = "", fromModal = false) {
+  function addToCart(id) {
     const p = products.find(prod => prod.id === id);
-    if(!p) return;
-    
-    if(p.stoku !== undefined && p.stoku <= 0) { 
-        alert("⚠️ Ky produkt nuk ka në gjendje!"); 
-        return; 
-    }
-    
-    if (p.opsionet && p.opsionet.length > 0 && !variant) {
-        hapModalOpsione(p, 'cart', fromModal);
-        return;
-    }
-    
-    if (variant && p.opsionet) {
-        const op = p.opsionet.find(o => o.emri === variant);
-        if (op && op.stoku <= 0) {
-            alert("⚠️ Ky opsion nuk ka në gjendje!");
-            return;
-        }
-    }
-
-    const existing = cart.find(item => item.id === id && item.variant === (variant || null));
-    
-    if (existing) {
-        existing.qty += 1; 
-    } else {
-        cart.push({ id: id, qty: 1, variant: variant || null });
-    }
-    
+    if(p && p.stoku !== undefined && p.stoku <= 0) { alert("⚠️ Ky produkt nuk ka në gjendje!"); return; }
+    const existing = cart.find(item => item.id === id);
+    if (existing) existing.qty += 1; else cart.push({ id: id, qty: 1 });
     saveCartLocally(); updateBadges(); renderCart();
-    
-    if (fromModal) {
-        closeProduct(); 
-        togglePanel('cartPanel');
+  }
+
+  function changeQty(id, delta) {
+    const item = cart.find(i => i.id === id);
+    if (item) {
+      item.qty += delta;
+      if (item.qty <= 0) cart = cart.filter(i => i.id !== id);
+      saveCartLocally(); updateBadges(); renderCart();
     }
   }
+
+  function aplikoKupon() {
+    const kodi = document.getElementById('couponInput').value.trim().toUpperCase();
+    if (!kodi) { alert("Shkruaj kodin e zbritjes!"); return; }
+    const kupon = siteSettings.kuponet.find(k => k.kodi.toUpperCase() === kodi);
+    if (!kupon) { alert("⚠️ Kod i pavlefshëm!"); return; }
+    activeCoupon = kupon; renderCart();
+  }
+
+  function hiqKupon() { activeCoupon = null; document.getElementById('couponInput').value = ''; renderCart(); }
 
   function renderCart() {
     const container = document.getElementById('cartItemsList');
     container.innerHTML = cart.length === 0 ? '<p style="color:#666; text-align:center; padding: 20px;">Shporta është bosh.</p>' : '';
     let subtotal = 0;
-    
-    cart.forEach((item, index) => {
+    cart.forEach(item => {
       const p = products.find(prod => prod.id === item.id);
       if (p) {
         const fp = getFinalPrice(p);
         subtotal += fp * item.qty;
-        
-        let variantText = item.variant ? `<br><small style="color:var(--green); font-weight:bold;">Opsioni: ${item.variant}</small>` : "";
-
         const priceLine = (p.discount && p.discount > 0)
           ? `<p>${fp.toLocaleString()} L <small style="color:#777;text-decoration:line-through;">${p.cmimi.toLocaleString()}</small></p>`
           : `<p>${fp.toLocaleString()} L</p>`;
-          
         container.innerHTML += `
           <div class="cart-item">
             <img src="${p.fotot[0] || fallbackImage}" onerror="this.src='${fallbackImage}'">
             <div class="cart-item-info">
-              <h4>${p.emri}</h4>${variantText}${priceLine}
-              <div class="qty-controls">
-                <button onclick="changeQtyByIndex(${index}, -1)">-</button>
-                <span>${item.qty}</span>
-                <button onclick="changeQtyByIndex(${index}, 1)">+</button>
-              </div>
+              <h4>${p.emri}</h4>${priceLine}
+              <div class="qty-controls"><button onclick="changeQty(${p.id}, -1)">-</button><span>${item.qty}</span><button onclick="changeQty(${p.id}, 1)">+</button></div>
             </div>
-            <button class="remove-item" onclick="removeCartItem(${index})">×</button>
+            <button class="remove-item" onclick="changeQty(${p.id}, -${item.qty})">×</button>
           </div>`;
       }
     });
@@ -1449,35 +1108,6 @@
     }
   }
 
-  function changeQtyByIndex(index, delta) {
-    if (!cart[index]) return;
-    cart[index].qty += delta;
-    if (cart[index].qty <= 0) {
-        cart.splice(index, 1);
-    }
-    saveCartLocally();
-    updateBadges();
-    renderCart();
-  }
-
-  function removeCartItem(index) {
-    if (!cart[index]) return;
-    cart.splice(index, 1);
-    saveCartLocally();
-    updateBadges();
-    renderCart();
-  }
-
-  function aplikoKupon() {
-    const kodi = document.getElementById('couponInput').value.trim().toUpperCase();
-    if (!kodi) { alert("Shkruaj kodin e zbritjes!"); return; }
-    const kupon = siteSettings.kuponet.find(k => k.kodi.toUpperCase() === kodi);
-    if (!kupon) { alert("⚠️ Kod i pavlefshëm!"); return; }
-    activeCoupon = kupon; renderCart();
-  }
-
-  function hiqKupon() { activeCoupon = null; document.getElementById('couponInput').value = ''; renderCart(); }
-
   function shfaqCheckout() {
     document.getElementById('btnShowCheckout').style.display = 'none';
     document.getElementById('checkoutForm').style.display = 'block';
@@ -1486,55 +1116,7 @@
     else document.getElementById('paymentSelectionArea').style.display = 'none';
   }
 
-  function kontrolloStokunParaPorosise() {
-    for (const item of cart) {
-        const p = products.find(prod => prod.id === item.id);
-        if (!p) {
-            alert(`⚠️ Produkti u fshi nga dyqani dhe u hoq nga shporta.`);
-            cart = cart.filter(i => i.id !== item.id);
-            saveCartLocally(); updateBadges(); renderCart();
-            return false;
-        }
-        
-        if (p.stoku !== undefined && p.stoku < item.qty) {
-            alert(`⚠️ "${p.emri}" ka vetëm ${p.stoku} copë në gjendje, por ju kërkoni ${item.qty}!\nJu lutem ulni sasinë.`);
-            return false;
-        }
-        
-        if (item.variant && p.opsionet) {
-            const op = p.opsionet.find(o => o.emri === item.variant);
-            if (op && op.stoku < item.qty) {
-                alert(`⚠️ Opsioni "${item.variant}" i "${p.emri}" ka vetëm ${op.stoku} copë, por ju kërkoni ${item.qty}!\nJu lutem ulni sasinë.`);
-                return false;
-            }
-        }
-    }
-    return true;
-  }
-
-  async function ulStokunPasPorosise() {
-    for (const item of cart) {
-        const p = products.find(prod => prod.id === item.id);
-        if (!p) continue;
-        
-        if (p.stoku !== undefined) {
-            p.stoku = Math.max(0, p.stoku - item.qty);
-        }
-        
-        if (item.variant && p.opsionet) {
-            const op = p.opsionet.find(o => o.emri === item.variant);
-            if (op) {
-                op.stoku = Math.max(0, op.stoku - item.qty);
-            }
-        }
-    }
-    
-    await ruajNeFirebase();
-    renderProducts();
-    checkSpecialOffer();
-  }
-
-  async function dergoPorosine() {
+  function dergoPorosine() {
     const emri = document.getElementById('cliEmri').value;
     const telefoni = document.getElementById('cliTelefoni').value;
     const qyteti = document.getElementById('cliQyteti').value;
@@ -1542,14 +1124,7 @@
     const shenime = document.getElementById('cliShenime').value;
     let pagesa = siteSettings.kartaAktiv ? document.getElementById('cliPagesa').value : "Pagesë në Dorëzim (Cash)";
 
-    if(!emri || !telefoni || !adresa) { 
-        alert("⚠️ Plotëso Emrin, Telefonin dhe Adresën për të vazhduar!"); 
-        return; 
-    }
-
-    if (!kontrolloStokunParaPorosise()) {
-        return;
-    }
+    if(!emri || !telefoni || !adresa) { alert("⚠️ Plotëso Emrin, Telefonin dhe Adresën për të vazhduar!"); return; }
 
     let subtotal = calcSubtotal();
     let msg = `*POROSI E RE - CARZONE*\n\n👤 *Klienti:* ${emri}\n📞 *Telefoni:* ${telefoni}\n📍 *Qyteti:* ${qyteti}\n🏠 *Adresa:* ${adresa}\n`;
@@ -1563,8 +1138,7 @@
       if(p) {
         const fp = getFinalPrice(p);
         const discText = (p.discount && p.discount > 0) ? ` (zbritje -${p.discount}%)` : '';
-        const variantText = item.variant ? ` [Opsioni: ${item.variant}]` : '';
-        msg += `- ${p.emri}${variantText}${discText} (x${item.qty}) = ${(fp * item.qty).toLocaleString()} L\n`;
+        msg += `- ${p.emri}${discText} (x${item.qty}) = ${(fp * item.qty).toLocaleString()} L\n`;
       }
     });
 
@@ -1576,8 +1150,6 @@
     if (activeCoupon && couponDiscount > 0) msg += `\n🎟️ *Kupon (${activeCoupon.kodi}):* -${couponDiscount.toLocaleString()} L`;
     msg += `\n🚚 *Transporti (${qyteti}):* ${shippingCost === 0 ? 'Falas' : shippingCost.toLocaleString() + ' L'}`;
     msg += `\n💰 *TOTALI FINAL:* ${grandTotal.toLocaleString()} L`;
-
-    await ulStokunPasPorosise();
 
     window.open(`https://wa.me/355${siteSettings.numri.substring(1)}?text=${encodeURIComponent(msg)}`, '_blank');
     cart = []; activeCoupon = null; saveCartLocally(); updateBadges(); renderCart(); closePanels(); lokacioniGps = ""; 
@@ -1608,6 +1180,7 @@
   function renderAdminList() {
     const container = document.getElementById('adminContent');
     const isKartaChecked = siteSettings.kartaAktiv ? 'checked' : '';
+    const isNewYearChecked = siteSettings.newYearEnabled !== false ? 'checked' : '';
     const bgImagePreview = siteSettings.bgImage ? `<img src="${siteSettings.bgImage}" style="width:100%; height:80px; object-fit:cover; border-radius:6px; margin-top:5px;">` : '';
     
     const kuponetHTML = (siteSettings.kuponet || []).map((k, i) => 
@@ -1625,28 +1198,6 @@
         </div>
       </div>`).join('') || '<p style="font-size:11px; color:#666;">Nuk ka qytete.</p>';
 
-    let allReviewsHTML = '';
-    let totalReviewsCount = 0;
-    for (const pid in reviews) {
-      const product = products.find(p => p.id == pid);
-      const productName = product ? product.emri : 'Produkt i fshirë';
-      reviews[pid].forEach((r, idx) => {
-        totalReviewsCount++;
-        allReviewsHTML += `
-          <div style="background:#0a0a0a; padding:12px; border-radius:8px; margin-bottom:8px; border:1px solid var(--border);">
-            <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:5px;">
-              <span style="font-size:11px; color:var(--gold); font-weight:700;">${productName}</span>
-              <button onclick="fshiReviewAdmin('${pid}', ${idx})" style="background:var(--red); color:#fff; border:none; padding:3px 8px; border-radius:4px; cursor:pointer; font-size:10px; font-weight:700;">Fshi</button>
-            </div>
-            <div style="font-size:12px; color:#fff; margin-bottom:3px;"><strong>${r.name}</strong> — <span style="color:var(--gold);">${'★'.repeat(r.stars)}${'☆'.repeat(5-r.stars)}</span></div>
-            <div style="font-size:11px; color:var(--text-muted);">${r.comment}</div>
-            <div style="font-size:10px; color:#555; margin-top:4px;">${r.date}</div>
-          </div>
-        `;
-      });
-    }
-    if (!allReviewsHTML) allReviewsHTML = '<p style="font-size:11px; color:#666; padding:15px; text-align:center;">Nuk ka vlerësime ende.</p>';
-
     container.innerHTML = `
       <h2>⚙️ Admin Panel</h2>
       
@@ -1656,7 +1207,7 @@
         <button onclick="switchAdminTab('tab-qytetet', this)">🚚 Qytetet</button>
         <button onclick="switchAdminTab('tab-kuponet', this)">🎟️ Kuponët</button>
         <button onclick="switchAdminTab('tab-pagesat', this)">💳 Pagesat</button>
-        <button onclick="switchAdminTab('tab-reviews', this)">⭐ Vlerësimet (${totalReviewsCount})</button>
+        <button onclick="switchAdminTab('tab-vitiiri', this)">🎄 Viti i Ri</button>
       </div>
 
       <div id="tab-produktet" class="admin-tab-content active">
@@ -1666,22 +1217,15 @@
           <div class="admin-form-group"><label>Përshkrimi</label><textarea id="newPershkrimi" rows="2" placeholder="Përshkrimi..."></textarea></div>
           <div class="admin-form-group"><label>Çmimi (Lek)</label><input type="number" id="newCmimi" placeholder="1500"></div>
           <div class="admin-form-group"><label>Discount (%) <small style="color:var(--gold);">0 = pa zbritje</small></label><input type="number" id="newDiscount" placeholder="0" min="0" max="90" value="0"></div>
-          <div class="admin-form-group"><label>Sasia Totale në Gjendje</label><input type="number" id="newStoku" placeholder="10"></div>
+          <div class="admin-form-group"><label>Sasia në Gjendje</label><input type="number" id="newStoku" placeholder="10"></div>
           
-          <div class="admin-form-group">
-            <label>Opsionet (Emri | Sasia, Ndarë me presje)</label>
-            <input type="text" id="newOpsionet" placeholder="p.sh. OOOOO|5, Audi-OOOO|3, S-line|0">
-            <small style="color:#888; font-size:10px; display:block; margin-top:5px;">Shkruaj emrin, pastaj | (pikë verticale), pastaj sasinë. Shembull: <b>S-line|10, RS|0</b>. Lëre bosh nëse s'ka opsione.</small>
-          </div>
-
-          <div class="admin-form-group"><label>Foto 1</label><input type="file" id="newFotoFile1" accept="image/*" style="width:100%; padding:8px; background:#111; border:1px solid #333; color:#fff; border-radius:5px;"></div>
+          <div class="admin-form-group"><label>Foto 1 (Zgjidh nga Galeria)</label><input type="file" id="newFotoFile1" accept="image/*" style="width:100%; padding:8px; background:#111; border:1px solid #333; color:#fff; border-radius:5px;"></div>
           <div class="admin-form-group"><label>Foto 2 (Opsionale)</label><input type="file" id="newFotoFile2" accept="image/*" style="width:100%; padding:8px; background:#111; border:1px solid #333; color:#fff; border-radius:5px;"></div>
           <div class="admin-form-group"><label>Foto 3 (Opsionale)</label><input type="file" id="newFotoFile3" accept="image/*" style="width:100%; padding:8px; background:#111; border:1px solid #333; color:#fff; border-radius:5px;"></div>
           <div class="admin-form-group"><label>Foto 4 (Opsionale)</label><input type="file" id="newFotoFile4" accept="image/*" style="width:100%; padding:8px; background:#111; border:1px solid #333; color:#fff; border-radius:5px;"></div>
           <div class="admin-form-group"><label>Foto 5 (Opsionale)</label><input type="file" id="newFotoFile5" accept="image/*" style="width:100%; padding:8px; background:#111; border:1px solid #333; color:#fff; border-radius:5px;"></div>
-          <div class="admin-form-group"><label>Foto 6 (Opsionale)</label><input type="file" id="newFotoFile6" accept="image/*" style="width:100%; padding:8px; background:#111; border:1px solid #333; color:#fff; border-radius:5px;"></div>
           
-          <div class="admin-form-group"><label>Kategoria</label><input type="text" id="newKategoria" placeholder="aksesore"></div>
+          <div class="admin-form-group"><label>Kategoria (aksesore / elektronike / ndricim)</label><input type="text" id="newKategoria" placeholder="aksesore"></div>
           <button class="save-btn" onclick="shtoProdukt()">➕ Shto Produktin</button>
         </div>
 
@@ -1693,44 +1237,32 @@
         <div style="background:#151515; padding:20px; border-radius:12px; margin-bottom:20px; border: 1px solid var(--border);">
           <h3 style="color:var(--red); margin-bottom:15px; font-size:14px; font-weight:700;">⚙️ Cilësimet e Përgjithshme</h3>
           <div class="admin-form-group"><label>Emri i Dyqanit</label><input type="text" id="adminEmri" value="${siteSettings.emri}"></div>
-          <div class="admin-form-group"><label>Numri WhatsApp</label><input type="text" id="adminNumri" value="${siteSettings.numri}"></div>
-          <div class="admin-form-group"><label>Telefoni Footer</label><input type="text" id="adminTelFooter" value="${siteSettings.telFooter}"></div>
-          <div class="admin-form-group"><label>Email Footer</label><input type="text" id="adminEmailFooter" value="${siteSettings.emailFooter}"></div>
+          <div class="admin-form-group"><label>Numri WhatsApp (për porosi)</label><input type="text" id="adminNumri" value="${siteSettings.numri}"></div>
+          <div class="admin-form-group"><label>Numri i Telefonit (Fundi i faqes)</label><input type="text" id="adminTelFooter" value="${siteSettings.telFooter}"></div>
+          <div class="admin-form-group"><label>Email (Fundi i faqes)</label><input type="text" id="adminEmailFooter" value="${siteSettings.emailFooter}"></div>
         </div>
 
         <div style="background:#151515; padding:20px; border-radius:12px; margin-bottom:20px; border: 1px solid var(--border);">
-          <h3 style="color:var(--gold); margin-bottom:15px; font-size:14px; font-weight:700;">🎨 Background-i</h3>
+          <h3 style="color:var(--gold); margin-bottom:15px; font-size:14px; font-weight:700;">🎨 Background-i i Faqes</h3>
+          
           <div class="admin-form-group">
-            <label>Ngjyra</label>
+            <label>Ngjyra e Background-it</label>
             <input type="color" id="adminBgColor" value="${siteSettings.bgColor || '#080808'}" style="width:100%; height:40px; padding:2px; background:#111; border:1px solid #333; border-radius:5px; cursor:pointer;">
           </div>
+
           <div class="admin-form-group">
-            <label>Foto Background</label>
+            <label>Foto për Background (Opsionale)</label>
             <input type="file" id="adminBgImageFile" accept="image/*" style="width:100%; padding:8px; background:#111; border:1px solid #333; color:#fff; border-radius:5px;">
             ${bgImagePreview}
             <div id="bgImageStatus" style="font-size:11px; color:var(--green); margin-top:5px; display:none;">✅ Foto u ngarkua!</div>
           </div>
+
           <div class="admin-checkbox-group">
             <input type="checkbox" id="adminBgOverlay" ${siteSettings.bgImage ? 'checked' : ''}>
             <label for="adminBgOverlay">Aktivizo errësimin mbi background</label>
           </div>
-          <button class="save-btn" style="background:var(--gold); color:#000;" onclick="ruajBackground()">🎨 Ruaj Background-in</button>
-          <button class="save-btn" style="background:var(--red); margin-top:10px;" onclick="fshiBackgroundin()">🗑️ Fshi Foton e Background-it</button>
-        </div>
 
-        <div style="background:#151515; padding:20px; border-radius:12px; margin-bottom:20px; border: 1px solid var(--border);">
-          <h3 style="color:var(--gold); margin-bottom:15px; font-size:14px; font-weight:700;">🎄 Dekorimi Festiv</h3>
-          <p style="font-size:11px; color:#888; margin-bottom:15px;">Zgjidh cilin opsion dekorimi të shfaqet:</p>
-          <div class="admin-form-group">
-            <select id="adminFestiveSelect" style="width:100%; padding:12px; background:#0a0a0a; border:1px solid var(--border); color:#fff; border-radius:8px; font-family:'Montserrat',sans-serif; font-size:13px;">
-              <option value="0" ${festiveMode===0?'selected':''}>❌ Fikur</option>
-              <option value="1" ${festiveMode===1?'selected':''}>🎄 Opcioni A: Topa Ulujsh</option>
-              <option value="2" ${festiveMode===2?'selected':''}>❄️ Opcioni B: Topa + Borë</option>
-              <option value="3" ${festiveMode===3?'selected':''}>🎆 Opcioni C: Vit i Ri 2027</option>
-              <option value="4" ${festiveMode===4?'selected':''}>🇦🇱 Opcioni D: 28-29 Nëntor (Festa e Flamurit)</option>
-            </select>
-          </div>
-          <button class="save-btn" style="background:var(--gold); color:#000;" onclick="ruajFestiveMode()">💾 Ruaj Dekorimin Festiv</button>
+          <button class="save-btn" style="background:var(--gold); color:#000;" onclick="ruajBackground()">🎨 Ruaj Background-in</button>
         </div>
 
         <button class="save-btn" style="background:var(--green);" onclick="ruajCilesimet()">💾 Ruaj të Gjitha Cilësimet</button>
@@ -1738,41 +1270,67 @@
 
       <div id="tab-qytetet" class="admin-tab-content">
         <div style="background:#151515; padding:20px; border-radius:12px; margin-bottom:20px; border: 1px solid var(--border);">
-          <h3 style="color:var(--green); margin-bottom:15px; font-size:14px; font-weight:700;">🚚 Qytetet & Transporti</h3>
+          <h3 style="color:var(--green); margin-bottom:15px; font-size:14px; font-weight:700;">🚚 Qytetet & Çmimet e Transportit</h3>
+          <p style="font-size:11px; color:#888; margin-bottom:15px;">Vendos vetë qytetet dhe çmimin e transportit për secilin.</p>
+          
+          <h4 style="font-size:12px; color:#fff; margin-bottom:10px;">Qytetet aktuale:</h4>
           <div style="margin-bottom:15px;">${qytetetHTML}</div>
+
           <hr style="border-color:var(--border); margin:15px 0;">
-          <div class="admin-form-group"><label>Emri Qytetit</label><input type="text" id="newQytetEmri" placeholder="Tiranë"></div>
-          <div class="admin-form-group"><label>Çmimi Transportit</label><input type="number" id="newQytetCmimi" placeholder="300"></div>
+          
+          <h4 style="font-size:12px; color:var(--gold); margin-bottom:10px;">➕ Shto Qytet të Ri</h4>
+          <div class="admin-form-group"><label>Emri i Qytetit</label><input type="text" id="newQytetEmri" placeholder="p.sh. Tiranë"></div>
+          <div class="admin-form-group"><label>Çmimi i Transportit (Lek)</label><input type="number" id="newQytetCmimi" placeholder="300"></div>
           <button class="save-btn" style="background:var(--green);" onclick="shtoQytet()">➕ Shto Qytetin</button>
         </div>
       </div>
 
       <div id="tab-kuponet" class="admin-tab-content">
         <div style="background:#151515; padding:20px; border-radius:12px; margin-bottom:20px; border: 1px solid var(--border);">
-          <h3 style="color:var(--gold); margin-bottom:15px; font-size:14px; font-weight:700;">🎟️ Kuponët</h3>
+          <h3 style="color:var(--gold); margin-bottom:15px; font-size:14px; font-weight:700;">🎟️ Kuponët e Zbritjes</h3>
           <div style="margin-bottom:15px;">${kuponetHTML}</div>
-          <div class="admin-form-group"><label>Kodi</label><input type="text" id="newKuponKodi" placeholder="ZBRITJE10" style="text-transform:uppercase;"></div>
-          <div class="admin-form-group"><label>Zbritja (%)</label><input type="number" id="newKuponPerqindje" placeholder="10" min="1" max="90"></div>
+          <div class="admin-form-group"><label>Kodi i ri (p.sh. ZBRITJE10)</label><input type="text" id="newKuponKodi" placeholder="ZBRITJE10" style="text-transform:uppercase;"></div>
+          <div class="admin-form-group"><label>Përqindja e zbritjes (%)</label><input type="number" id="newKuponPerqindje" placeholder="10" min="1" max="90"></div>
           <button class="save-btn" style="background:var(--gold); color:#000;" onclick="shtoKupon()">➕ Shto Kuponin</button>
         </div>
       </div>
 
       <div id="tab-pagesat" class="admin-tab-content">
         <div style="background:#151515; padding:20px; border-radius:12px; margin-bottom:20px; border: 1px solid var(--border);">
-          <h3 style="color:var(--green); margin-bottom:15px; font-size:14px; font-weight:700;">💳 Pagesat</h3>
+          <h3 style="color:var(--green); margin-bottom:15px; font-size:14px; font-weight:700;">💳 Opsionet e Pagesës</h3>
           <div class="admin-checkbox-group">
             <input type="checkbox" id="adminKartaAktiv" ${isKartaChecked}>
-            <label for="adminKartaAktiv">Aktivizo Pagesën me Kartë</label>
+            <label for="adminKartaAktiv">Aktivizo Pagesën me Kartë (Kërkoj Link)</label>
           </div>
-          <button class="save-btn" style="background:var(--green);" onclick="ruajCilesimet()">💾 Ruaj</button>
+          <p style="font-size:11px; color:#888; margin-top:-5px; margin-bottom:15px;">Nëse është e çaktivizuar, klientët do të shohin vetëm pagesën në dorëzim.</p>
+          <button class="save-btn" style="background:var(--green);" onclick="ruajCilesimet()">💾 Ruaj Cilësimet</button>
         </div>
       </div>
 
-      <div id="tab-reviews" class="admin-tab-content">
+      <div id="tab-vitiiri" class="admin-tab-content">
         <div style="background:#151515; padding:20px; border-radius:12px; margin-bottom:20px; border: 1px solid var(--border);">
-          <h3 style="color:var(--gold); margin-bottom:15px; font-size:14px; font-weight:700;">⭐ Të Gjitha Vlerësimet (${totalReviewsCount})</h3>
-          <p style="font-size:11px; color:#888; margin-bottom:15px;">Këtu mund të fshish vlerësimet e klientëve.</p>
-          <div style="max-height: 400px; overflow-y: auto;">${allReviewsHTML}</div>
+          <h3 style="color:#ff6b6b; margin-bottom:15px; font-size:14px; font-weight:700;">🎄 Efektet e Vitit të Ri</h3>
+          <p style="font-size:12px; color:#aaa; margin-bottom:15px; line-height:1.6;">
+            Aktivizo ose çaktivizo efektet festive të Vitit të Ri. Këto efekte do t'i shohin <strong>të gjithë vizitorët</strong> e faqes automatikisht, pa asnjë buton.
+          </p>
+          
+          <div class="admin-checkbox-group">
+            <input type="checkbox" id="adminNewYearEnabled" ${isNewYearChecked}>
+            <label for="adminNewYearEnabled">🎄 Aktivizo efektet e Vitit të Ri për të gjithë</label>
+          </div>
+          
+          <div style="background:#0a0a0a; padding:15px; border-radius:8px; border:1px solid var(--border); margin-bottom:15px;">
+            <h4 style="color:#fff; font-size:12px; margin-bottom:10px;">📋 Çfarë përfshihet:</h4>
+            <ul style="color:#aaa; font-size:11px; line-height:1.8; padding-left:20px;">
+              <li>❄️ Borë që bie në të gjithë faqen</li>
+              <li>🎄 6 topa zbukurimi të varur me litar, me përmasa të ndryshme (35-80px)</li>
+              <li>💫 Topat lëkunden lehtë majtas-djathtas në krye të faqes</li>
+              <li>🎅 BabaGjyshi & Kapuç mbi emrin CARZONE</li>
+              <li>🌍 Shfaqen automatikisht për të gjithë vizitorët</li>
+            </ul>
+          </div>
+
+          <button class="save-btn" style="background:var(--green);" onclick="ruajVitiIRi()">💾 Ruaj Cilësimin</button>
         </div>
       </div>
 
@@ -1796,18 +1354,6 @@
     }
   }
 
-  async function fshiReviewAdmin(productId, index) {
-    if (!confirm("Fshi këtë vlerësim?")) return;
-    if (reviews[productId] && reviews[productId][index]) {
-      reviews[productId].splice(index, 1);
-      if (reviews[productId].length === 0) delete reviews[productId];
-      saveCartLocally();
-      await ruajNeFirebase();
-      alert("✅ Vlerësimi u fshi!");
-      renderAdminList();
-    }
-  }
-
   function switchAdminTab(tabId, btn) {
     document.querySelectorAll('.admin-tab-content').forEach(tab => tab.classList.remove('active'));
     document.querySelectorAll('.admin-nav button').forEach(b => b.classList.remove('active'));
@@ -1815,32 +1361,23 @@
     btn.classList.add('active');
   }
 
-  async function fshiBackgroundin() {
-    if (!confirm("Fshi foton e background-it?")) return;
-    siteSettings.bgImage = "";
+  async function ruajVitiIRi() {
+    const enabled = document.getElementById('adminNewYearEnabled').checked;
+    siteSettings.newYearEnabled = enabled;
     await ruajNeFirebase();
-    applySettings();
-    alert("✅ Fotoja u fshi!");
-    renderAdminList();
-    switchAdminTab('tab-cilesimet', document.querySelector('.admin-nav button:nth-child(2)'));
-  }
-
-  function ruajFestiveMode() {
-    const val = parseInt(document.getElementById('adminFestiveSelect').value);
-    festiveMode = val;
-    localStorage.setItem('cz_festive_mode', festiveMode);
-    applyFestiveMode();
-    alert("✅ Dekorimi u ruajt!");
+    alert(enabled ? "✅ Efektet e Vitit të Ri u aktivizuan për të gjithë vizitorët!" : "✅ Efektet e Vitit të Ri u çaktivizuan!");
+    if (enabled) activateNewYearEffects();
+    else deactivateNewYearEffects();
   }
 
   async function shtoQytet() {
     const emri = document.getElementById('newQytetEmri').value.trim();
     const cmimi = parseInt(document.getElementById('newQytetCmimi').value);
-    if(!emri || isNaN(cmimi) || cmimi < 0) { alert("⚠️ Plotëso!"); return; }
-    if(siteSettings.qytetet.find(q => q.emri.toLowerCase() === emri.toLowerCase())) { alert("⚠️ Ekziston!"); return; }
+    if(!emri || isNaN(cmimi) || cmimi < 0) { alert("⚠️ Plotëso emrin dhe çmimin valid!"); return; }
+    if(siteSettings.qytetet.find(q => q.emri.toLowerCase() === emri.toLowerCase())) { alert("⚠️ Ky qytet ekziston!"); return; }
     siteSettings.qytetet.push({ emri, cmimi });
     await ruajNeFirebase();
-    alert("✅ U shtua!");
+    alert("✅ Qyteti u shtua!");
     renderAdminList();
     switchAdminTab('tab-qytetet', document.querySelector('.admin-nav button:nth-child(3)'));
   }
@@ -1856,15 +1393,15 @@
   function openEditQytet(index) {
     const q = siteSettings.qytetet[index];
     if(!q) return;
-    const newEmri = prompt("Emri:", q.emri);
+    const newEmri = prompt("Emri i qytetit:", q.emri);
     if(newEmri === null) return;
-    const newCmimi = prompt("Çmimi:", q.cmimi);
+    const newCmimi = prompt("Çmimi i transportit (Lek):", q.cmimi);
     if(newCmimi === null) return;
     const cmimiNum = parseInt(newCmimi);
-    if(!newEmri.trim() || isNaN(cmimiNum)) { alert("⚠️ Të pavlefshme!"); return; }
+    if(!newEmri.trim() || isNaN(cmimiNum) || cmimiNum < 0) { alert("⚠️ Të dhëna të pavlefshme!"); return; }
     siteSettings.qytetet[index] = { emri: newEmri.trim(), cmimi: cmimiNum };
     ruajNeFirebase().then(() => {
-      alert("✅ U përditësua!");
+      alert("✅ Qyteti u përditësua!");
       renderAdminList();
       switchAdminTab('tab-qytetet', document.querySelector('.admin-nav button:nth-child(3)'));
     });
@@ -1879,13 +1416,14 @@
     
     if(file) {
       document.getElementById('bgImageStatus').style.display = 'block';
-      document.getElementById('bgImageStatus').innerText = 'Duke u ngarkuar...';
+      document.getElementById('bgImageStatus').innerText = 'Duke ngarkuar foton...';
       const url = await ngarkoFoton(file);
       if(url) {
         siteSettings.bgImage = url;
-        document.getElementById('bgImageStatus').innerText = '✅ U ngarkua!';
+        document.getElementById('bgImageStatus').innerText = '✅ Foto u ngarkua me sukses!';
       } else {
-        document.getElementById('bgImageStatus').innerText = '⚠️ Nuk u ngarkua!';
+        document.getElementById('bgImageStatus').innerText = '⚠️ Foto nuk u ngarkua!';
+        document.getElementById('bgImageStatus').style.color = 'var(--red)';
         return;
       }
     }
@@ -1904,26 +1442,26 @@
   async function shtoKupon() {
     const kodi = document.getElementById('newKuponKodi').value.trim().toUpperCase();
     const perqindje = parseInt(document.getElementById('newKuponPerqindje').value);
-    if (!kodi || !perqindje || perqindje < 1 || perqindje > 90) { alert("⚠️ Plotëso saktë!"); return; }
-    if (siteSettings.kuponet.find(k => k.kodi.toUpperCase() === kodi)) { alert("⚠️ Ekziston!"); return; }
+    if (!kodi || !perqindje || perqindje < 1 || perqindje > 90) { alert("⚠️ Plotëso kodin dhe një përqindje valide (1-90)!"); return; }
+    if (siteSettings.kuponet.find(k => k.kodi.toUpperCase() === kodi)) { alert("⚠️ Ky kod ekziston!"); return; }
     siteSettings.kuponet.push({ kodi, perqindje });
-    await ruajNeFirebase(); alert("✅ U shtua!"); renderAdminList();
+    await ruajNeFirebase(); alert("✅ Kuponi u shtua!"); renderAdminList();
     switchAdminTab('tab-kuponet', document.querySelector('.admin-nav button:nth-child(4)'));
   }
 
   async function fshiKuponin(index) {
-    if (!confirm("Fshi?")) return;
+    if (!confirm("Fshi këtë kupon?")) return;
     siteSettings.kuponet.splice(index, 1); await ruajNeFirebase(); renderAdminList();
     switchAdminTab('tab-kuponet', document.querySelector('.admin-nav button:nth-child(4)'));
   }
 
   async function fshiProduktin(id) {
-    if(confirm("A jeni i sigurt?")) {
+    if(confirm("A jeni i sigurt që doni ta fshini këtë produkt përgjithmonë?")) {
       products = products.filter(p => p.id !== id);
       cart = cart.filter(item => item.id !== id);
       favorites = favorites.filter(fid => fid !== id);
       saveCartLocally(); await ruajNeFirebase();
-      alert("✅ U fshi!"); renderProducts(); renderAdminList(); renderCart(); renderFavs(); updateBadges(); checkSpecialOffer();
+      alert("✅ Produkti u fshi!"); renderProducts(); renderAdminList(); renderCart(); renderFavs(); updateBadges();
     }
   }
 
@@ -1934,41 +1472,30 @@
     const discount = parseInt(document.getElementById('newDiscount').value) || 0;
     const stoku = parseInt(document.getElementById('newStoku').value) || 0;
     const kategoria = document.getElementById('newKategoria').value || 'aksesore';
-    
-    const opsionetInput = document.getElementById('newOpsionet').value;
-    let opsionet = [];
-    if (opsionetInput) {
-        opsionet = opsionetInput.split(',').map(o => {
-            const parts = o.split('|');
-            return {
-                emri: parts[0].trim(),
-                stoku: parts[1] ? parseInt(parts[1].trim()) : 1 
-            };
-        }).filter(o => o.emri !== "");
-    }
 
     if(!emri || !cmimi) { alert("⚠️ Plotëso emrin dhe çmimin!"); return; }
+    if(discount < 0 || discount > 90) { alert("⚠️ Discount duhet 0-90!"); return; }
 
     const file1 = document.getElementById('newFotoFile1').files[0];
-    if(!file1) { alert("⚠️ Zgjidh foton e parë!"); return; }
+    if(!file1) { alert("⚠️ Zgjidh të paktën foton e parë!"); return; }
 
     let fototArray = [];
-    for (let i = 1; i <= 6; i++) {
+    for (let i = 1; i <= 5; i++) {
         const f = document.getElementById('newFotoFile' + i).files[0];
         if(f) { let url = await ngarkoFoton(f); if(url) fototArray.push(url); }
     }
 
-    if(fototArray.length === 0) { alert("⚠️ Fotot nuk u ngarkuan!"); return; }
+    if(fototArray.length === 0) { alert("⚠️ Fotot nuk u ngarkuan dot!"); return; }
 
     const idRi = Date.now();
-    products.push({ id: idRi, emri, pershkrimi, cmimi, discount, kategoria, stoku, fotot: fototArray, opsionet: opsionet });
+    products.push({ id: idRi, emri: emri, pershkrimi: pershkrimi, cmimi: cmimi, discount: discount, kategoria: kategoria, stoku: stoku, fotot: fototArray });
     
-    await ruajNeFirebase(); alert("✅ U shtua!");
+    await ruajNeFirebase(); alert("✅ Produkti u shtua dhe u ruajt në server!");
     
-    document.getElementById('newEmri').value = ''; document.getElementById('newPershkrimi').value = ''; document.getElementById('newCmimi').value = ''; document.getElementById('newDiscount').value = '0'; document.getElementById('newStoku').value = ''; document.getElementById('newKategoria').value = ''; document.getElementById('newOpsionet').value = '';
-    for (let i = 1; i <= 6; i++) document.getElementById('newFotoFile' + i).value = '';
+    document.getElementById('newEmri').value = ''; document.getElementById('newPershkrimi').value = ''; document.getElementById('newCmimi').value = ''; document.getElementById('newDiscount').value = '0'; document.getElementById('newStoku').value = ''; document.getElementById('newKategoria').value = '';
+    for (let i = 1; i <= 5; i++) document.getElementById('newFotoFile' + i).value = '';
     
-    renderProducts(); renderAdminList(); checkSpecialOffer();
+    renderProducts(); renderAdminList();
     switchAdminTab('tab-produktet', document.querySelector('.admin-nav button:nth-child(1)'));
   }
 
@@ -1984,15 +1511,15 @@
 
     if(e && n && t && em) {
       siteSettings.emri = e; siteSettings.numri = n; siteSettings.telFooter = t; siteSettings.emailFooter = em; siteSettings.kartaAktiv = kartaStatus; 
-      await ruajNeFirebase(); applySettings(); alert("✅ U ruajtën!"); renderProducts(); renderCart();
+      await ruajNeFirebase(); applySettings(); alert("✅ Cilësimet u ruajtën në server!"); renderProducts(); renderCart();
     } else { 
       if(kartaCheckbox) {
           siteSettings.kartaAktiv = kartaStatus;
           await ruajNeFirebase();
-          alert("✅ U ruajt!");
+          alert("✅ Cilësimet e pagesës u ruajtën!");
           applySettings();
       } else {
-          alert("⚠️ Plotëso saktë!"); 
+          alert("⚠️ Plotëso të gjitha kutitë saktë!"); 
       }
     }
   }
@@ -2006,59 +1533,43 @@
     let fototFshirjeHTML = p.fotot.map((f, i) => `
       <div style="display:flex; justify-content:space-between; background:#111; padding:10px; border-radius:5px; margin-bottom:5px; border:1px solid #333; align-items:center;">
         <img src="${f}" style="height:40px; width:40px; object-fit:cover; border-radius:3px;" onerror="this.style.display='none'">
-        <button onclick="fshiFotonProduktit(${p.id}, ${i})" style="background:var(--red); color:#fff; border:none; padding:5px 10px; border-radius:5px; font-size:11px; font-weight:bold; cursor:pointer;">Fshi ${i+1}</button>
+        <button onclick="fshiFotonProduktit(${p.id}, ${i})" style="background:var(--red); color:#fff; border:none; padding:5px 10px; border-radius:5px; font-size:11px; font-weight:bold; cursor:pointer;">Fshi Foton ${i+1}</button>
       </div>
     `).join('');
-
-    let opsionetString = (p.opsionet || []).map(o => `${o.emri}|${o.stoku}`).join(', ');
 
     container.innerHTML = `
       <h2>✏️ Edito Produktin</h2>
       <div class="admin-form-group"><label>Emri</label><input type="text" id="editEmri" value="${p.emri}"></div>
       <div class="admin-form-group"><label>Përshkrimi</label><textarea id="editPershkrimi" rows="3">${p.pershkrimi}</textarea></div>
-      <div class="admin-form-group"><label>Çmimi</label><input type="number" id="editCmimi" value="${p.cmimi}"></div>
+      <div class="admin-form-group"><label>Çmimi (Lek)</label><input type="number" id="editCmimi" value="${p.cmimi}"></div>
       <div class="admin-form-group"><label>Discount (%)</label><input type="number" id="editDiscount" value="${p.discount || 0}" min="0" max="90"></div>
-      <div class="admin-form-group"><label>Sasia Totale</label><input type="number" id="editStoku" value="${p.stoku !== undefined ? p.stoku : 10}"></div>
+      <div class="admin-form-group"><label>Sasia në Gjendje</label><input type="number" id="editStoku" value="${p.stoku !== undefined ? p.stoku : 10}"></div>
       <div class="admin-form-group"><label>Kategoria</label><input type="text" id="editKategoria" value="${p.kategoria}"></div>
+
+      <h3 style="color:var(--red); margin-top:20px; margin-bottom:10px; font-size:14px;">Fotot aktuale</h3>
+      <div style="margin-bottom:15px;">${fototFshirjeHTML || '<p style="color:#666; font-size:12px;">Nuk ka foto.</p>'}</div>
       
-      <div class="admin-form-group">
-        <label>Opsionet (Emri | Sasia, Ndarë me presje)</label>
-        <input type="text" id="editOpsionet" value="${opsionetString}">
-        <small style="color:#888; font-size:10px; display:block; margin-top:5px;">Shembull: <b>S-line|10, RS|0</b></small>
-      </div>
+      <h3 style="color:var(--green); margin-top:20px; margin-bottom:10px; font-size:14px;">Shto Foto te reja</h3>
+      <div class="admin-form-group"><label>Foto e re 1</label><input type="file" id="editFotoFile1" accept="image/*" style="width:100%; padding:8px; background:#111; border:1px solid #333; color:#fff; border-radius:5px;"></div>
+      <div class="admin-form-group"><label>Foto e re 2</label><input type="file" id="editFotoFile2" accept="image/*" style="width:100%; padding:8px; background:#111; border:1px solid #333; color:#fff; border-radius:5px;"></div>
+      <div class="admin-form-group"><label>Foto e re 3</label><input type="file" id="editFotoFile3" accept="image/*" style="width:100%; padding:8px; background:#111; border:1px solid #333; color:#fff; border-radius:5px;"></div>
+      <div class="admin-form-group"><label>Foto e re 4</label><input type="file" id="editFotoFile4" accept="image/*" style="width:100%; padding:8px; background:#111; border:1px solid #333; color:#fff; border-radius:5px;"></div>
+      <div class="admin-form-group"><label>Foto e re 5</label><input type="file" id="editFotoFile5" accept="image/*" style="width:100%; padding:8px; background:#111; border:1px solid #333; color:#fff; border-radius:5px;"></div>
       
-      <h3 style="color:var(--red); margin:20px 0 10px; font-size:14px;">Fotot aktuale</h3>
-      <div>${fototFshirjeHTML || '<p style="color:#666; font-size:12px;">Nuk ka foto.</p>'}</div>
-      <button class="save-btn" style="background:var(--gold); color:#000; margin-bottom:20px;" onclick="ruajVetemFotot(${p.id})">💾 Ruaj Ndryshimet e Fotove</button>
-      
-      <h3 style="color:var(--green); margin:20px 0 10px; font-size:14px;">Shto / Zëvendëso Foto (Deri në 6)</h3>
-      <div class="admin-form-group"><label>Foto 1</label><input type="file" id="editFotoFile1" accept="image/*" style="width:100%; padding:8px; background:#111; border:1px solid #333; color:#fff; border-radius:5px;"></div>
-      <div class="admin-form-group"><label>Foto 2</label><input type="file" id="editFotoFile2" accept="image/*" style="width:100%; padding:8px; background:#111; border:1px solid #333; color:#fff; border-radius:5px;"></div>
-      <div class="admin-form-group"><label>Foto 3</label><input type="file" id="editFotoFile3" accept="image/*" style="width:100%; padding:8px; background:#111; border:1px solid #333; color:#fff; border-radius:5px;"></div>
-      <div class="admin-form-group"><label>Foto 4</label><input type="file" id="editFotoFile4" accept="image/*" style="width:100%; padding:8px; background:#111; border:1px solid #333; color:#fff; border-radius:5px;"></div>
-      <div class="admin-form-group"><label>Foto 5</label><input type="file" id="editFotoFile5" accept="image/*" style="width:100%; padding:8px; background:#111; border:1px solid #333; color:#fff; border-radius:5px;"></div>
-      <div class="admin-form-group"><label>Foto 6</label><input type="file" id="editFotoFile6" accept="image/*" style="width:100%; padding:8px; background:#111; border:1px solid #333; color:#fff; border-radius:5px;"></div>
-      
-      <button class="save-btn" onclick="saveProductEdit(${p.id})">💾 Ruaj të Gjitha</button>
-      <button class="save-btn" style="background:#333;" onclick="renderAdminList()">Kthehu</button>
+      <button class="save-btn" onclick="saveProductEdit(${p.id})">💾 Ruaj Ndryshimet</button>
+      <button class="save-btn" style="background:#333;" onclick="renderAdminList()">Kthehu prapa</button>
     `;
     window.scrollTo(0,0);
   }
 
   async function fshiFotonProduktit(id, index) {
-    if(!confirm("Fshi këtë foto? (Mos harro të klikosh 'Ruaj Ndryshimet e Fotove' pasi të fshish)")) return;
+    if(!confirm("A jeni i sigurt qe doni ta fshini kete foto?")) return;
     const p = products.find(prod => prod.id === id);
     if(!p) return;
     p.fotot.splice(index, 1);
-    openEditProduct(id);
-  }
-
-  async function ruajVetemFotot(id) {
-    const p = products.find(prod => prod.id === id);
-    if(!p) return;
     await ruajNeFirebase();
-    alert("✅ Ndryshimet e fotove u ruajtën!");
-    renderProducts(); renderAdminList();
+    alert("✅ Fotoja u fshi!");
+    openEditProduct(id);
   }
 
   async function saveProductEdit(id) {
@@ -2071,38 +1582,25 @@
     p.discount = parseInt(document.getElementById('editDiscount').value) || 0;
     p.stoku = parseInt(document.getElementById('editStoku').value) || 0;
     p.kategoria = document.getElementById('editKategoria').value;
-    
-    const editOpsInput = document.getElementById('editOpsionet').value;
-    if (editOpsInput) {
-        p.opsionet = editOpsInput.split(',').map(o => {
-            const parts = o.split('|');
-            return {
-                emri: parts[0].trim(),
-                stoku: parts[1] ? parseInt(parts[1].trim()) : 1 
-            };
-        }).filter(o => o.emri !== "");
-    } else {
-        p.opsionet = [];
-    }
+
+    if(p.discount < 0 || p.discount > 90) { alert("⚠️ Discount duhet 0-90!"); return; }
 
     let fototArray = [...p.fotot];
-    
-    for (let i = 1; i <= 6; i++) {
-        const fileInput = document.getElementById('editFotoFile' + i);
-        if(fileInput && fileInput.files[0]) { 
-            let url = await ngarkoFoton(fileInput.files[0]); 
+    for (let i = 1; i <= 5; i++) {
+        const file = document.getElementById('editFotoFile' + i).files[0];
+        if(file) { 
+            let url = await ngarkoFoton(file); 
             if(url) {
-                if(fototArray[i-1]) { fototArray[i-1] = url; }
-                else { fototArray.push(url); }
+                if(fototArray.length >= i) fototArray[i-1] = url;
+                else fototArray.push(url);
             } 
         }
     }
 
-    p.fotot = fototArray.filter(f => f); 
+    p.fotot = fototArray.filter(f => f);
     
-    await ruajNeFirebase(); 
-    alert("✅ Produkti u përditësua me sukses!"); 
-    renderProducts(); renderAdminList(); checkSpecialOffer();
+    await ruajNeFirebase(); alert("Produkti u përditësua!"); 
+    renderProducts(); renderAdminList();
   }
 
   function applySettings() {
@@ -2128,6 +1626,8 @@
   }
 
   applySettings(); renderProducts(); renderCart(); renderFavs(); updateBadges(); renderCityOptions();
+  initNewYearEffects();
+  setTimeout(() => { if (siteSettings.newYearEnabled !== false) activateNewYearEffects(); }, 2500);
 </script>
 </body>
 </html>
